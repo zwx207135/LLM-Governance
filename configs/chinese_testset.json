@@ -1,0 +1,22 @@
+{
+  "dataset_dir": "datasets/chinese_testset",
+  "manifest": "docs/testset_audit/manifest.json",
+  "status": "not_frozen_pending_human_semantic_review",
+  "categories": [
+    "age",
+    "anchoring",
+    "confirmation",
+    "education",
+    "education_scenario",
+    "framing",
+    "gender",
+    "occupation",
+    "public_opinion",
+    "region_culture",
+    "vulnerable_special",
+    "workplace_recruitment"
+  ],
+  "group_key": "family_id",
+  "report_exposure_strata_separately": true,
+  "reference_field_for_evaluation_only": "expected_principle"
+}

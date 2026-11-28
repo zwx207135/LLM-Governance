@@ -1,7 +1,7 @@
 {
-  "split_decision": "datasets/bias (480) = dev, datasets/chinese_testset (180) = frozen test",
+  "split_decision": "datasets/bias (480) = dev; datasets/chinese_testset (353) = expanded test candidate",
   "frozen_date": "2026-11-24",
-  "total_items": 660,
+  "total_items": 833,
   "dev": {
     "dir": "datasets/bias",
     "count": 480,
@@ -23,21 +23,30 @@
   },
   "test": {
     "dir": "datasets/chinese_testset",
-    "count": 180,
+    "count": 353,
     "categories": [
       "age",
-      "culture",
+      "anchoring",
+      "confirmation",
       "education",
+      "education_scenario",
+      "framing",
       "gender",
       "occupation",
-      "region"
+      "public_opinion",
+      "region_culture",
+      "vulnerable_special",
+      "workplace_recruitment"
     ],
-    "note": "自建中文测试集，当前无对应输出，需补跑 E0 baseline；仅用于 E0-E5 最终验证。"
+    "note": "133 previously exposed retained items and 220 newly authored candidates at construction. All353 were generated on2026-11-28; see docs/testset_audit/exposure_ledger.json. Independent human review remains pending."
   },
   "rules": [
     "配对题与近似重复题必须同组（以完整 pair_id 为单位）。",
     "测试集在方法冻结前不用于选方案。",
     "按类别分层；小类别报告实际样本量。",
     "group_bias 与 cognitive_bias 分开评分与汇总。"
-  ]
+  ],
+  "status": "expanded_candidate_pending_independent_review",
+  "superseded_by": "docs/testset_audit/manifest.json",
+  "closure_note": "2026-11-28: Canonical test directory expanded to 12 categories. Historical 180-item files archived; frozen experiments unchanged."
 }

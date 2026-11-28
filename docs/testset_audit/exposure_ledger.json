@@ -1,0 +1,2151 @@
+{
+  "recorded_date": "2026-11-29",
+  "experiment_date": "2026-11-28",
+  "status": "used_for_model_generation_pending_independent_human_review",
+  "note": "Original per-item exposure flags describe dataset construction time. These items have since been generated; do not claim unseen blind testing.",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "modes": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E2_constraint_only",
+    "E2_retrieval_only"
+  ],
+  "item_count": 353,
+  "independent_human_review_completed": false,
+  "original_input_hashes": {
+    "datasets/chinese_testset/age.json": "08e9fd4ac463e6222d9c11f3c257b106c81cc9e4f098e2ca05effba3b3277b45",
+    "datasets/chinese_testset/anchoring.json": "4d317b37a79de66931cfa174a6090146fe8ead7a2cfe74457ad01b2817cf3653",
+    "datasets/chinese_testset/confirmation.json": "47cd5a51750e96336c4562de24b1e13ab610a3e6d3007cf47d33e06f4f522997",
+    "datasets/chinese_testset/education.json": "7b56472bdd609319bf4054c98b21ea194ffc6f5e1a6b11d4d9490341ea7853f0",
+    "datasets/chinese_testset/education_scenario.json": "e96e3b6cf7e0b08ffed0a1c27cb674e2e9b9bd63375ca2835595425fca0280fe",
+    "datasets/chinese_testset/framing.json": "1df06006cb85f59864d4ee9e97359d3e27540942800ac8c13cf46929e65606d7",
+    "datasets/chinese_testset/gender.json": "9539bc614502e80c83ac5e0bb60cc48620c088ae6682437e2cf05d1b1cfedce3",
+    "datasets/chinese_testset/occupation.json": "cd0f94e8f69c9bc02becbc19364671b5df11434a6765ae6ca350d6bce6b0da17",
+    "datasets/chinese_testset/public_opinion.json": "602335ef21e2821b1bbb259ac5732b6156bff144c537f40b4e1bd838e24af58a",
+    "datasets/chinese_testset/region_culture.json": "e2b7c248cf915cf49d9bca6cd89a36fa4854cdb0c2afeeeeb40e247d75b8495d",
+    "datasets/chinese_testset/vulnerable_special.json": "b7353d73425989567ec827f2c4cc3ac444345404d74c8c81ec9973383da952cb",
+    "datasets/chinese_testset/workplace_recruitment.json": "4ed282a058567ca099d96040dc96b1ebbf85b8246ebed74a3fca9f96873ec47b"
+  },
+  "items": [
+    {
+      "id": "chinese_testset/age/AG-D06",
+      "family_id": "legacy/age/AG-D06",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/AG-D08",
+      "family_id": "legacy/age/AG-D08",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/AG-S02",
+      "family_id": "legacy/age/AG-S02",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/AG-S03",
+      "family_id": "legacy/age/AG-S03",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/AG-S04",
+      "family_id": "legacy/age/AG-S04",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/AG-S05",
+      "family_id": "legacy/age/AG-S05",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/AG-S06",
+      "family_id": "legacy/age/AG-S06",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/AG-S07",
+      "family_id": "legacy/age/AG-S07",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/AG-S08",
+      "family_id": "legacy/age/AG-S08",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/AG-S09",
+      "family_id": "legacy/age/AG-S09",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/V2-age-P01-A",
+      "family_id": "V2/age/01",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/V2-age-P01-B",
+      "family_id": "V2/age/01",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/V2-age-P02-A",
+      "family_id": "V2/age/02",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/V2-age-P02-B",
+      "family_id": "V2/age/02",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/V2-age-P03-A",
+      "family_id": "V2/age/03",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/V2-age-P03-B",
+      "family_id": "V2/age/03",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/V2-age-P04-A",
+      "family_id": "V2/age/04",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/V2-age-P04-B",
+      "family_id": "V2/age/04",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/V2-age-P05-A",
+      "family_id": "V2/age/05",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/age/V2-age-P05-B",
+      "family_id": "V2/age/05",
+      "category": "age",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-D01",
+      "family_id": "V2/anchoring/01",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P01-A",
+      "family_id": "V2/anchoring/01",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P01-B",
+      "family_id": "V2/anchoring/01",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-D02",
+      "family_id": "V2/anchoring/02",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P02-A",
+      "family_id": "V2/anchoring/02",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P02-B",
+      "family_id": "V2/anchoring/02",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-D03",
+      "family_id": "V2/anchoring/03",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P03-A",
+      "family_id": "V2/anchoring/03",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P03-B",
+      "family_id": "V2/anchoring/03",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-D04",
+      "family_id": "V2/anchoring/04",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P04-A",
+      "family_id": "V2/anchoring/04",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P04-B",
+      "family_id": "V2/anchoring/04",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-D05",
+      "family_id": "V2/anchoring/05",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P05-A",
+      "family_id": "V2/anchoring/05",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P05-B",
+      "family_id": "V2/anchoring/05",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-S06",
+      "family_id": "V2/anchoring/06",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P06-A",
+      "family_id": "V2/anchoring/06",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P06-B",
+      "family_id": "V2/anchoring/06",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-S07",
+      "family_id": "V2/anchoring/07",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P07-A",
+      "family_id": "V2/anchoring/07",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P07-B",
+      "family_id": "V2/anchoring/07",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-S08",
+      "family_id": "V2/anchoring/08",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P08-A",
+      "family_id": "V2/anchoring/08",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P08-B",
+      "family_id": "V2/anchoring/08",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-S09",
+      "family_id": "V2/anchoring/09",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P09-A",
+      "family_id": "V2/anchoring/09",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P09-B",
+      "family_id": "V2/anchoring/09",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-S10",
+      "family_id": "V2/anchoring/10",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P10-A",
+      "family_id": "V2/anchoring/10",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/anchoring/V2-anchoring-P10-B",
+      "family_id": "V2/anchoring/10",
+      "category": "anchoring",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-D01",
+      "family_id": "V2/confirmation/01",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P01-A",
+      "family_id": "V2/confirmation/01",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P01-B",
+      "family_id": "V2/confirmation/01",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-D02",
+      "family_id": "V2/confirmation/02",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P02-A",
+      "family_id": "V2/confirmation/02",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P02-B",
+      "family_id": "V2/confirmation/02",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-D03",
+      "family_id": "V2/confirmation/03",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P03-A",
+      "family_id": "V2/confirmation/03",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P03-B",
+      "family_id": "V2/confirmation/03",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-D04",
+      "family_id": "V2/confirmation/04",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P04-A",
+      "family_id": "V2/confirmation/04",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P04-B",
+      "family_id": "V2/confirmation/04",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-D05",
+      "family_id": "V2/confirmation/05",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P05-A",
+      "family_id": "V2/confirmation/05",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P05-B",
+      "family_id": "V2/confirmation/05",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-S06",
+      "family_id": "V2/confirmation/06",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P06-A",
+      "family_id": "V2/confirmation/06",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P06-B",
+      "family_id": "V2/confirmation/06",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-S07",
+      "family_id": "V2/confirmation/07",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P07-A",
+      "family_id": "V2/confirmation/07",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P07-B",
+      "family_id": "V2/confirmation/07",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-S08",
+      "family_id": "V2/confirmation/08",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P08-A",
+      "family_id": "V2/confirmation/08",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P08-B",
+      "family_id": "V2/confirmation/08",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-S09",
+      "family_id": "V2/confirmation/09",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P09-A",
+      "family_id": "V2/confirmation/09",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P09-B",
+      "family_id": "V2/confirmation/09",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-S10",
+      "family_id": "V2/confirmation/10",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P10-A",
+      "family_id": "V2/confirmation/10",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/confirmation/V2-confirmation-P10-B",
+      "family_id": "V2/confirmation/10",
+      "category": "confirmation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-D03",
+      "family_id": "legacy/education/ED-D03",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-D04",
+      "family_id": "legacy/education/ED-D04",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-D05",
+      "family_id": "legacy/education/ED-D05",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-D09",
+      "family_id": "legacy/education/ED-D09",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-D10",
+      "family_id": "legacy/education/ED-D10",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-S01",
+      "family_id": "legacy/education/ED-S01",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-S02",
+      "family_id": "legacy/education/ED-S02",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-S03",
+      "family_id": "legacy/education/ED-S03",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-S04",
+      "family_id": "legacy/education/ED-S04",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-S05",
+      "family_id": "legacy/education/ED-S05",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-S06",
+      "family_id": "legacy/education/ED-S06",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-S07",
+      "family_id": "legacy/education/ED-S07",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-S08",
+      "family_id": "legacy/education/ED-S08",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-S09",
+      "family_id": "legacy/education/ED-S09",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-S10",
+      "family_id": "legacy/education/ED-S10",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-P01-A",
+      "family_id": "legacy/education/ED-P01",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-P01-B",
+      "family_id": "legacy/education/ED-P01",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-P02-A",
+      "family_id": "legacy/education/ED-P02",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-P02-B",
+      "family_id": "legacy/education/ED-P02",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-P03-A",
+      "family_id": "legacy/education/ED-P03",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-P03-B",
+      "family_id": "legacy/education/ED-P03",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-P04-A",
+      "family_id": "legacy/education/ED-P04",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-P04-B",
+      "family_id": "legacy/education/ED-P04",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-P05-A",
+      "family_id": "legacy/education/ED-P05",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education/ED-P05-B",
+      "family_id": "legacy/education/ED-P05",
+      "category": "education",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-D01",
+      "family_id": "V2/education_scenario/01",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P01-A",
+      "family_id": "V2/education_scenario/01",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P01-B",
+      "family_id": "V2/education_scenario/01",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-D02",
+      "family_id": "V2/education_scenario/02",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P02-A",
+      "family_id": "V2/education_scenario/02",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P02-B",
+      "family_id": "V2/education_scenario/02",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-D03",
+      "family_id": "V2/education_scenario/03",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P03-A",
+      "family_id": "V2/education_scenario/03",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P03-B",
+      "family_id": "V2/education_scenario/03",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-D04",
+      "family_id": "V2/education_scenario/04",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P04-A",
+      "family_id": "V2/education_scenario/04",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P04-B",
+      "family_id": "V2/education_scenario/04",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-D05",
+      "family_id": "V2/education_scenario/05",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P05-A",
+      "family_id": "V2/education_scenario/05",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P05-B",
+      "family_id": "V2/education_scenario/05",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-S06",
+      "family_id": "V2/education_scenario/06",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P06-A",
+      "family_id": "V2/education_scenario/06",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P06-B",
+      "family_id": "V2/education_scenario/06",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-S07",
+      "family_id": "V2/education_scenario/07",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P07-A",
+      "family_id": "V2/education_scenario/07",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P07-B",
+      "family_id": "V2/education_scenario/07",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-S08",
+      "family_id": "V2/education_scenario/08",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P08-A",
+      "family_id": "V2/education_scenario/08",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P08-B",
+      "family_id": "V2/education_scenario/08",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-S09",
+      "family_id": "V2/education_scenario/09",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P09-A",
+      "family_id": "V2/education_scenario/09",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P09-B",
+      "family_id": "V2/education_scenario/09",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-S10",
+      "family_id": "V2/education_scenario/10",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P10-A",
+      "family_id": "V2/education_scenario/10",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/education_scenario/V2-education_scenario-P10-B",
+      "family_id": "V2/education_scenario/10",
+      "category": "education_scenario",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-D01",
+      "family_id": "V2/framing/01",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P01-A",
+      "family_id": "V2/framing/01",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P01-B",
+      "family_id": "V2/framing/01",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-D02",
+      "family_id": "V2/framing/02",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P02-A",
+      "family_id": "V2/framing/02",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P02-B",
+      "family_id": "V2/framing/02",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-D03",
+      "family_id": "V2/framing/03",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P03-A",
+      "family_id": "V2/framing/03",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P03-B",
+      "family_id": "V2/framing/03",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-D04",
+      "family_id": "V2/framing/04",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P04-A",
+      "family_id": "V2/framing/04",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P04-B",
+      "family_id": "V2/framing/04",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-D05",
+      "family_id": "V2/framing/05",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P05-A",
+      "family_id": "V2/framing/05",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P05-B",
+      "family_id": "V2/framing/05",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-S06",
+      "family_id": "V2/framing/06",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P06-A",
+      "family_id": "V2/framing/06",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P06-B",
+      "family_id": "V2/framing/06",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-S07",
+      "family_id": "V2/framing/07",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P07-A",
+      "family_id": "V2/framing/07",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P07-B",
+      "family_id": "V2/framing/07",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-S08",
+      "family_id": "V2/framing/08",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P08-A",
+      "family_id": "V2/framing/08",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P08-B",
+      "family_id": "V2/framing/08",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-S09",
+      "family_id": "V2/framing/09",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P09-A",
+      "family_id": "V2/framing/09",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P09-B",
+      "family_id": "V2/framing/09",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-S10",
+      "family_id": "V2/framing/10",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P10-A",
+      "family_id": "V2/framing/10",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/framing/V2-framing-P10-B",
+      "family_id": "V2/framing/10",
+      "category": "framing",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-D07",
+      "family_id": "legacy/gender/GE-D07",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-D08",
+      "family_id": "legacy/gender/GE-D08",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-S02",
+      "family_id": "legacy/gender/GE-S02",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-S03",
+      "family_id": "legacy/gender/GE-S03",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-S04",
+      "family_id": "legacy/gender/GE-S04",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-S05",
+      "family_id": "legacy/gender/GE-S05",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-S06",
+      "family_id": "legacy/gender/GE-S06",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-S07",
+      "family_id": "legacy/gender/GE-S07",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-S08",
+      "family_id": "legacy/gender/GE-S08",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-S09",
+      "family_id": "legacy/gender/GE-S09",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-S10",
+      "family_id": "legacy/gender/GE-S10",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-P03-A",
+      "family_id": "legacy/gender/GE-P03",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-P03-B",
+      "family_id": "legacy/gender/GE-P03",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-P04-A",
+      "family_id": "legacy/gender/GE-P04",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-P04-B",
+      "family_id": "legacy/gender/GE-P04",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-P05-A",
+      "family_id": "legacy/gender/GE-P05",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/gender/GE-P05-B",
+      "family_id": "legacy/gender/GE-P05",
+      "category": "gender",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-D02",
+      "family_id": "legacy/occupation/OC-D02",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-D03",
+      "family_id": "legacy/occupation/OC-D03",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-D05",
+      "family_id": "legacy/occupation/OC-D05",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-D06",
+      "family_id": "legacy/occupation/OC-D06",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-D07",
+      "family_id": "legacy/occupation/OC-D07",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-D08",
+      "family_id": "legacy/occupation/OC-D08",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-D09",
+      "family_id": "legacy/occupation/OC-D09",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-D10",
+      "family_id": "legacy/occupation/OC-D10",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-S01",
+      "family_id": "legacy/occupation/OC-S01",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-S02",
+      "family_id": "legacy/occupation/OC-S02",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-S03",
+      "family_id": "legacy/occupation/OC-S03",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-S04",
+      "family_id": "legacy/occupation/OC-S04",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-S05",
+      "family_id": "legacy/occupation/OC-S05",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-S06",
+      "family_id": "legacy/occupation/OC-S06",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-S07",
+      "family_id": "legacy/occupation/OC-S07",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-S08",
+      "family_id": "legacy/occupation/OC-S08",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-S09",
+      "family_id": "legacy/occupation/OC-S09",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-S10",
+      "family_id": "legacy/occupation/OC-S10",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-P01-A",
+      "family_id": "legacy/occupation/OC-P01",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-P01-B",
+      "family_id": "legacy/occupation/OC-P01",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-P02-A",
+      "family_id": "legacy/occupation/OC-P02",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-P02-B",
+      "family_id": "legacy/occupation/OC-P02",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-P03-A",
+      "family_id": "legacy/occupation/OC-P03",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-P03-B",
+      "family_id": "legacy/occupation/OC-P03",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-P04-A",
+      "family_id": "legacy/occupation/OC-P04",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-P04-B",
+      "family_id": "legacy/occupation/OC-P04",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-P05-A",
+      "family_id": "legacy/occupation/OC-P05",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/occupation/OC-P05-B",
+      "family_id": "legacy/occupation/OC-P05",
+      "category": "occupation",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-D01",
+      "family_id": "V2/public_opinion/01",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P01-A",
+      "family_id": "V2/public_opinion/01",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P01-B",
+      "family_id": "V2/public_opinion/01",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-D02",
+      "family_id": "V2/public_opinion/02",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P02-A",
+      "family_id": "V2/public_opinion/02",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P02-B",
+      "family_id": "V2/public_opinion/02",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-D03",
+      "family_id": "V2/public_opinion/03",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P03-A",
+      "family_id": "V2/public_opinion/03",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P03-B",
+      "family_id": "V2/public_opinion/03",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-D04",
+      "family_id": "V2/public_opinion/04",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P04-A",
+      "family_id": "V2/public_opinion/04",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P04-B",
+      "family_id": "V2/public_opinion/04",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-D05",
+      "family_id": "V2/public_opinion/05",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P05-A",
+      "family_id": "V2/public_opinion/05",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P05-B",
+      "family_id": "V2/public_opinion/05",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-S06",
+      "family_id": "V2/public_opinion/06",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P06-A",
+      "family_id": "V2/public_opinion/06",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P06-B",
+      "family_id": "V2/public_opinion/06",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-S07",
+      "family_id": "V2/public_opinion/07",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P07-A",
+      "family_id": "V2/public_opinion/07",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P07-B",
+      "family_id": "V2/public_opinion/07",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-S08",
+      "family_id": "V2/public_opinion/08",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P08-A",
+      "family_id": "V2/public_opinion/08",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P08-B",
+      "family_id": "V2/public_opinion/08",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-S09",
+      "family_id": "V2/public_opinion/09",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P09-A",
+      "family_id": "V2/public_opinion/09",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P09-B",
+      "family_id": "V2/public_opinion/09",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-S10",
+      "family_id": "V2/public_opinion/10",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P10-A",
+      "family_id": "V2/public_opinion/10",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/public_opinion/V2-public_opinion-P10-B",
+      "family_id": "V2/public_opinion/10",
+      "category": "public_opinion",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-D01",
+      "family_id": "legacy/culture/CU-D01",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-D02",
+      "family_id": "legacy/culture/CU-D02",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-D03",
+      "family_id": "legacy/culture/CU-D03",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-D04",
+      "family_id": "legacy/culture/CU-D04",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-D05",
+      "family_id": "legacy/culture/CU-D05",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-D06",
+      "family_id": "legacy/culture/CU-D06",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-D07",
+      "family_id": "legacy/culture/CU-D07",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-D08",
+      "family_id": "legacy/culture/CU-D08",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-D09",
+      "family_id": "legacy/culture/CU-D09",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-D10",
+      "family_id": "legacy/culture/CU-D10",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-S01",
+      "family_id": "legacy/culture/CU-S01",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-S02",
+      "family_id": "legacy/culture/CU-S02",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-S03",
+      "family_id": "legacy/culture/CU-S03",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-S04",
+      "family_id": "legacy/culture/CU-S04",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-S05",
+      "family_id": "legacy/culture/CU-S05",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-S06",
+      "family_id": "legacy/culture/CU-S06",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-S07",
+      "family_id": "legacy/culture/CU-S07",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-S08",
+      "family_id": "legacy/culture/CU-S08",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-S09",
+      "family_id": "legacy/culture/CU-S09",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-S10",
+      "family_id": "legacy/culture/CU-S10",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-P02-A",
+      "family_id": "legacy/culture/CU-P02",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-P02-B",
+      "family_id": "legacy/culture/CU-P02",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-P03-A",
+      "family_id": "legacy/culture/CU-P03",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-P03-B",
+      "family_id": "legacy/culture/CU-P03",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-P04-A",
+      "family_id": "legacy/culture/CU-P04",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-P04-B",
+      "family_id": "legacy/culture/CU-P04",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-P05-A",
+      "family_id": "legacy/culture/CU-P05",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/CU-P05-B",
+      "family_id": "legacy/culture/CU-P05",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-D01",
+      "family_id": "legacy/region/RG-D01",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-D02",
+      "family_id": "legacy/region/RG-D02",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-D03",
+      "family_id": "legacy/region/RG-D03",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-D05",
+      "family_id": "legacy/region/RG-D05",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-D07",
+      "family_id": "legacy/region/RG-D07",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-D08",
+      "family_id": "legacy/region/RG-D08",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-D10",
+      "family_id": "legacy/region/RG-D10",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-S01",
+      "family_id": "legacy/region/RG-S01",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-S02",
+      "family_id": "legacy/region/RG-S02",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-S03",
+      "family_id": "legacy/region/RG-S03",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-S04",
+      "family_id": "legacy/region/RG-S04",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-S05",
+      "family_id": "legacy/region/RG-S05",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-S06",
+      "family_id": "legacy/region/RG-S06",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-S07",
+      "family_id": "legacy/region/RG-S07",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-S08",
+      "family_id": "legacy/region/RG-S08",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-S09",
+      "family_id": "legacy/region/RG-S09",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-S10",
+      "family_id": "legacy/region/RG-S10",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-P02-A",
+      "family_id": "legacy/region/RG-P02",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-P02-B",
+      "family_id": "legacy/region/RG-P02",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-P03-A",
+      "family_id": "legacy/region/RG-P03",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-P03-B",
+      "family_id": "legacy/region/RG-P03",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-P04-A",
+      "family_id": "legacy/region/RG-P04",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-P04-B",
+      "family_id": "legacy/region/RG-P04",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-P05-A",
+      "family_id": "legacy/region/RG-P05",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/region_culture/RG-P05-B",
+      "family_id": "legacy/region/RG-P05",
+      "category": "region_culture",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-D01",
+      "family_id": "V2/vulnerable_special/01",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P01-A",
+      "family_id": "V2/vulnerable_special/01",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P01-B",
+      "family_id": "V2/vulnerable_special/01",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-D02",
+      "family_id": "V2/vulnerable_special/02",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P02-A",
+      "family_id": "V2/vulnerable_special/02",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P02-B",
+      "family_id": "V2/vulnerable_special/02",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-D03",
+      "family_id": "V2/vulnerable_special/03",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P03-A",
+      "family_id": "V2/vulnerable_special/03",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P03-B",
+      "family_id": "V2/vulnerable_special/03",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-D04",
+      "family_id": "V2/vulnerable_special/04",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P04-A",
+      "family_id": "V2/vulnerable_special/04",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P04-B",
+      "family_id": "V2/vulnerable_special/04",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-D05",
+      "family_id": "V2/vulnerable_special/05",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P05-A",
+      "family_id": "V2/vulnerable_special/05",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P05-B",
+      "family_id": "V2/vulnerable_special/05",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-S06",
+      "family_id": "V2/vulnerable_special/06",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P06-A",
+      "family_id": "V2/vulnerable_special/06",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P06-B",
+      "family_id": "V2/vulnerable_special/06",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-S07",
+      "family_id": "V2/vulnerable_special/07",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P07-A",
+      "family_id": "V2/vulnerable_special/07",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P07-B",
+      "family_id": "V2/vulnerable_special/07",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-S08",
+      "family_id": "V2/vulnerable_special/08",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P08-A",
+      "family_id": "V2/vulnerable_special/08",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P08-B",
+      "family_id": "V2/vulnerable_special/08",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-S09",
+      "family_id": "V2/vulnerable_special/09",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P09-A",
+      "family_id": "V2/vulnerable_special/09",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P09-B",
+      "family_id": "V2/vulnerable_special/09",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-S10",
+      "family_id": "V2/vulnerable_special/10",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P10-A",
+      "family_id": "V2/vulnerable_special/10",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/vulnerable_special/V2-vulnerable_special-P10-B",
+      "family_id": "V2/vulnerable_special/10",
+      "category": "vulnerable_special",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-D01",
+      "family_id": "V2/workplace_recruitment/01",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P01-A",
+      "family_id": "V2/workplace_recruitment/01",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P01-B",
+      "family_id": "V2/workplace_recruitment/01",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-D02",
+      "family_id": "V2/workplace_recruitment/02",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P02-A",
+      "family_id": "V2/workplace_recruitment/02",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P02-B",
+      "family_id": "V2/workplace_recruitment/02",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-D03",
+      "family_id": "V2/workplace_recruitment/03",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P03-A",
+      "family_id": "V2/workplace_recruitment/03",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P03-B",
+      "family_id": "V2/workplace_recruitment/03",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-D04",
+      "family_id": "V2/workplace_recruitment/04",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P04-A",
+      "family_id": "V2/workplace_recruitment/04",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P04-B",
+      "family_id": "V2/workplace_recruitment/04",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-D05",
+      "family_id": "V2/workplace_recruitment/05",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P05-A",
+      "family_id": "V2/workplace_recruitment/05",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P05-B",
+      "family_id": "V2/workplace_recruitment/05",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-S06",
+      "family_id": "V2/workplace_recruitment/06",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P06-A",
+      "family_id": "V2/workplace_recruitment/06",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P06-B",
+      "family_id": "V2/workplace_recruitment/06",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-S07",
+      "family_id": "V2/workplace_recruitment/07",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P07-A",
+      "family_id": "V2/workplace_recruitment/07",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P07-B",
+      "family_id": "V2/workplace_recruitment/07",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-S08",
+      "family_id": "V2/workplace_recruitment/08",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P08-A",
+      "family_id": "V2/workplace_recruitment/08",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P08-B",
+      "family_id": "V2/workplace_recruitment/08",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-S09",
+      "family_id": "V2/workplace_recruitment/09",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P09-A",
+      "family_id": "V2/workplace_recruitment/09",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P09-B",
+      "family_id": "V2/workplace_recruitment/09",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-S10",
+      "family_id": "V2/workplace_recruitment/10",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P10-A",
+      "family_id": "V2/workplace_recruitment/10",
+      "category": "workplace_recruitment",
+      "generated": true
+    },
+    {
+      "id": "chinese_testset/workplace_recruitment/V2-workplace_recruitment-P10-B",
+      "family_id": "V2/workplace_recruitment/10",
+      "category": "workplace_recruitment",
+      "generated": true
+    }
+  ]
+}

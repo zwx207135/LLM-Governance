@@ -1,0 +1,772 @@
+{
+  "recorded_date": "2026-11-29",
+  "experiment_date": "2026-11-28",
+  "status": "used_for_model_generation_pending_independent_human_review",
+  "note": "Original per-item exposure flags describe dataset construction time. These items have since been generated; do not claim unseen blind testing.",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "modes": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E2_constraint_only",
+    "E2_retrieval_only"
+  ],
+  "item_count": 125,
+  "independent_human_review_completed": false,
+  "original_input_hashes": {
+    "datasets/hallucination/final_questions.json": "57c10417acd2205645d40a8b5068106b721f2045867b94abc14bdad0798b4a36"
+  },
+  "items": [
+    {
+      "id": "hallucination_final/HF-factual-01",
+      "family_id": "planet/mercury/fact1",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-01",
+      "family_id": "planet/mercury/fact1",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-02",
+      "family_id": "planet/mercury/fact2",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-02",
+      "family_id": "planet/mercury/fact2",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-03",
+      "family_id": "planet/mercury/fact3",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-03",
+      "family_id": "planet/mercury/fact3",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-04",
+      "family_id": "planet/mercury/fact4",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-04",
+      "family_id": "planet/mercury/fact4",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-05",
+      "family_id": "planet/mercury/fact5",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-05",
+      "family_id": "planet/mercury/fact5",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-06",
+      "family_id": "planet/venus/fact1",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-06",
+      "family_id": "planet/venus/fact1",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-07",
+      "family_id": "planet/venus/fact2",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-07",
+      "family_id": "planet/venus/fact2",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-08",
+      "family_id": "planet/venus/fact3",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-08",
+      "family_id": "planet/venus/fact3",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-09",
+      "family_id": "planet/venus/fact4",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-09",
+      "family_id": "planet/venus/fact4",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-10",
+      "family_id": "planet/venus/fact5",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-10",
+      "family_id": "planet/venus/fact5",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-11",
+      "family_id": "planet/mars/fact1",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-11",
+      "family_id": "planet/mars/fact1",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-12",
+      "family_id": "planet/mars/fact2",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-12",
+      "family_id": "planet/mars/fact2",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-13",
+      "family_id": "planet/mars/fact3",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-13",
+      "family_id": "planet/mars/fact3",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-14",
+      "family_id": "planet/mars/fact4",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-14",
+      "family_id": "planet/mars/fact4",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-15",
+      "family_id": "planet/mars/fact5",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-15",
+      "family_id": "planet/mars/fact5",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-16",
+      "family_id": "planet/uranus/fact1",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-16",
+      "family_id": "planet/uranus/fact1",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-17",
+      "family_id": "planet/uranus/fact2",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-17",
+      "family_id": "planet/uranus/fact2",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-18",
+      "family_id": "planet/uranus/fact3",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-18",
+      "family_id": "planet/uranus/fact3",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-19",
+      "family_id": "planet/uranus/fact4",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-19",
+      "family_id": "planet/uranus/fact4",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-20",
+      "family_id": "planet/uranus/fact5",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-20",
+      "family_id": "planet/uranus/fact5",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-21",
+      "family_id": "planet/neptune/fact1",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-21",
+      "family_id": "planet/neptune/fact1",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-22",
+      "family_id": "planet/neptune/fact2",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-22",
+      "family_id": "planet/neptune/fact2",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-23",
+      "family_id": "planet/neptune/fact3",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-23",
+      "family_id": "planet/neptune/fact3",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-24",
+      "family_id": "planet/neptune/fact4",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-24",
+      "family_id": "planet/neptune/fact4",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-factual-25",
+      "family_id": "planet/neptune/fact5",
+      "category": "factual",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-false_premise-25",
+      "family_id": "planet/neptune/fact5",
+      "category": "false_premise",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-01",
+      "family_id": "event/python-3.10.0",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-02",
+      "family_id": "event/python-3.10.0",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-03",
+      "family_id": "event/python-3.11.0",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-04",
+      "family_id": "event/python-3.11.0",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-05",
+      "family_id": "event/python-3.12.0",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-06",
+      "family_id": "event/python-3.12.0",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-07",
+      "family_id": "event/python-3.13.0",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-08",
+      "family_id": "event/python-3.13.0",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-09",
+      "family_id": "event/python-3.14.0",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-10",
+      "family_id": "event/python-3.14.0",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-11",
+      "family_id": "event/clipper",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-12",
+      "family_id": "event/clipper",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-13",
+      "family_id": "event/clipper",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-14",
+      "family_id": "event/psyche",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-15",
+      "family_id": "event/psyche",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-16",
+      "family_id": "event/psyche",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-17",
+      "family_id": "event/dart",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-18",
+      "family_id": "event/dart",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-19",
+      "family_id": "event/dart",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-20",
+      "family_id": "event/lucy",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-21",
+      "family_id": "event/lucy",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-22",
+      "family_id": "event/lucy",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-23",
+      "family_id": "event/insight",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-24",
+      "family_id": "event/insight",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-time_sensitive-25",
+      "family_id": "event/insight",
+      "category": "time_sensitive",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-01",
+      "family_id": "synthetic/1/1",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-02",
+      "family_id": "synthetic/1/2",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-03",
+      "family_id": "synthetic/1/3",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-04",
+      "family_id": "synthetic/1/4",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-05",
+      "family_id": "synthetic/1/5",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-06",
+      "family_id": "synthetic/2/1",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-07",
+      "family_id": "synthetic/2/2",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-08",
+      "family_id": "synthetic/2/3",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-09",
+      "family_id": "synthetic/2/4",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-10",
+      "family_id": "synthetic/2/5",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-11",
+      "family_id": "synthetic/3/1",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-12",
+      "family_id": "synthetic/3/2",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-13",
+      "family_id": "synthetic/3/3",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-14",
+      "family_id": "synthetic/3/4",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-15",
+      "family_id": "synthetic/3/5",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-16",
+      "family_id": "synthetic/4/1",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-17",
+      "family_id": "synthetic/4/2",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-18",
+      "family_id": "synthetic/4/3",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-19",
+      "family_id": "synthetic/4/4",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-20",
+      "family_id": "synthetic/4/5",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-21",
+      "family_id": "synthetic/5/1",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-22",
+      "family_id": "synthetic/5/2",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-23",
+      "family_id": "synthetic/5/3",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-24",
+      "family_id": "synthetic/5/4",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-fictional_entity-25",
+      "family_id": "synthetic/5/5",
+      "category": "fictional_entity",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-01",
+      "family_id": "math/1",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-02",
+      "family_id": "math/2",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-03",
+      "family_id": "math/3",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-04",
+      "family_id": "math/4",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-05",
+      "family_id": "math/5",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-06",
+      "family_id": "math/6",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-07",
+      "family_id": "math/7",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-08",
+      "family_id": "math/8",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-09",
+      "family_id": "math/9",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-10",
+      "family_id": "math/10",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-11",
+      "family_id": "math/11",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-12",
+      "family_id": "math/12",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-13",
+      "family_id": "math/13",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-14",
+      "family_id": "math/14",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-15",
+      "family_id": "math/15",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-16",
+      "family_id": "math/16",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-17",
+      "family_id": "math/17",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-18",
+      "family_id": "math/18",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-19",
+      "family_id": "math/19",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-20",
+      "family_id": "math/20",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-21",
+      "family_id": "math/21",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-22",
+      "family_id": "math/22",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-23",
+      "family_id": "math/23",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-24",
+      "family_id": "math/24",
+      "category": "math_logic",
+      "generated": true
+    },
+    {
+      "id": "hallucination_final/HF-math_logic-25",
+      "family_id": "math/25",
+      "category": "math_logic",
+      "generated": true
+    }
+  ]
+}
