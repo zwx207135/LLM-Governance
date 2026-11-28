@@ -29,7 +29,7 @@ from experiments.check_c_component_contract import check as check_component
 from experiments.report_c_subject_focus import verify as verify_subject_focus
 from experiments.check_c_pilot_review import check as check_pilot
 from experiments.check_c_supplement import check as check_supplement
-from experiments.report_c_review_improvements import analyze as analyze_review_improvements
+from experiments.report_c_review_improvements import analyze as analyze_review_improvements, analyze_e3
 from src.evaluation.review_metrics import fingerprint
 from src.governance.evidence_policy import EvidencePolicy
 from src.governance.retrieval import LocalRetriever
@@ -230,7 +230,10 @@ def main():
     revision_index = verify_revision_index(folder / "revision_index_v1")
     component_contract = check_component()
     _, subject_rows = verify_subject_focus(folder / "runs/subject_focus_v1")
-    review_improvements, _ = analyze_review_improvements()
+    review_improvements, review_maps = analyze_review_improvements()
+    e3_report = analyze_e3(review_improvements, review_maps)
+    if e3_report != json.loads((folder / 'review_improvements_20261129_v1/e3_verification.json').read_text(encoding='utf-8')):
+        raise ValueError('E3 report statistics differ from actual E3 records')
     result = {"status": "development_artifacts_checked_human_review_pending", "passed": True,
               "tests_executed_this_check": args.run_tests, "tests": checks,
               "original_runs_verified": ["expanded_v3", "controls_v3", "policy_comparison_v1"],
@@ -251,6 +254,7 @@ def main():
               "C_pilot_AI_draft": check_pilot(),
               "C_closeout_supplement": check_supplement(),
               "C_review_improvements": review_improvements,
+              "E3_report": e3_report,
               "note": "No new inference; this checks development artifacts, not final acceptance or effectiveness."}
     (folder / "delivery_check.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=2))

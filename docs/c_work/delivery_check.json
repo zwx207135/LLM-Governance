@@ -1,7 +1,7 @@
 {
   "status": "development_artifacts_checked_human_review_pending",
   "passed": true,
-  "tests_executed_this_check": true,
+  "tests_executed_this_check": false,
   "tests": {
     "tests_run": 176,
     "failures": 0,
@@ -358,6 +358,62 @@
     "default_policy_replaced": false,
     "model_calls_this_check": 0,
     "current_A_handoff_validated_rows": 48
+  },
+  "E3_report": {
+    "stage": "E3_development_results_not_formal_test",
+    "passed": true,
+    "primary_run": "a_contract_integration_20261129_v1",
+    "supplementary_math_candidate_run": "a_math_route_20261129_v1",
+    "unique_questions": 12,
+    "E3_model_calls": 24,
+    "control_model_calls_excluded": 48,
+    "requested_E3_config": {
+      "name": "E3",
+      "strategy": "basic",
+      "fairness": true,
+      "self_check": false,
+      "anti_hallucination": true,
+      "retrieval": true
+    },
+    "changed_answer_uids": [
+      "c_probe/math"
+    ],
+    "unchanged_answer_pairs": 11,
+    "runs": [
+      {
+        "run": "a_contract_integration_20261129_v1",
+        "unique_items": 12,
+        "records": 12,
+        "truncated": 1,
+        "input_tokens": 2068,
+        "output_tokens": 899,
+        "retrieval_status": {
+          "no_hit": 8,
+          "hit": 3,
+          "math_bypass": 1
+        },
+        "injected_chunks": 3,
+        "records_sha256": "374b0e654a285dc053389b0e926dd413989db4fb4a74e6835b317952357e84f5"
+      },
+      {
+        "run": "a_math_route_20261129_v1",
+        "unique_items": 12,
+        "records": 12,
+        "truncated": 1,
+        "input_tokens": 1996,
+        "output_tokens": 917,
+        "retrieval_status": {
+          "no_hit": 8,
+          "hit": 3,
+          "math_constraints_bypass": 1
+        },
+        "injected_chunks": 3,
+        "records_sha256": "5b4c901c4904be86b7e46906fe8b8f4f9a6fdb419cdfe9468bf54640f66b20e3"
+      }
+    ],
+    "independent_human_reviews": 0,
+    "formal_accuracy": null,
+    "math_candidate_changes_effective_C_switches": true
   },
   "note": "No new inference; this checks development artifacts, not final acceptance or effectiveness."
 }
