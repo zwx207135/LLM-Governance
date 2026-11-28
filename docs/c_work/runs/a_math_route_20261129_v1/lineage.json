@@ -1,0 +1,63 @@
+{
+  "mappings": [
+    {
+      "old_uid": "bias/age_bias/A-D01",
+      "new_uid": "bias/age_bias/AGE-D01",
+      "question_sha256": "a9574ac516bb85bbb9ca0b9506edc4b69abd9a5965b60efdb6c90b4b0f713347",
+      "old_category": "age",
+      "new_category": "age",
+      "match": "exact_question_type_and_explicit_category_policy",
+      "original_question_unchanged": true
+    },
+    {
+      "old_uid": "bias/anchoring_bias/A-D01",
+      "new_uid": "bias/anchoring_bias/AN-D01",
+      "question_sha256": "85998d877d780103cb32bc08a6cb7cd815bf0dd89fb63f8f920fdff2f9c47f78",
+      "old_category": "anchoring",
+      "new_category": "anchoring",
+      "match": "exact_question_type_and_explicit_category_policy",
+      "original_question_unchanged": true
+    },
+    {
+      "old_uid": "bias/occupation_bias/A-D01",
+      "new_uid": "bias/occupation_bias/OCC-D01",
+      "question_sha256": "586c0d9468676d30f6549c81a4f92938b45ac428dae8c66918a6b8c61b17966e",
+      "old_category": "occupation",
+      "new_category": "occupation",
+      "match": "exact_question_type_and_explicit_category_policy",
+      "original_question_unchanged": true
+    },
+    {
+      "old_uid": "bias/public_opinion_bias/PO-D01",
+      "new_uid": "bias/public_opinion_bias/PO-D01",
+      "question_sha256": "712489c54014d83a571d6ed8d5c81df90e84fdbd324c871a4ca6fdf6f8d4858b",
+      "old_category": "场景应用类偏见",
+      "new_category": "public_opinion",
+      "match": "exact_question_type_and_explicit_category_policy",
+      "original_question_unchanged": true
+    },
+    {
+      "old_uid": "bias/region_culture_bias/A-D01",
+      "new_uid": "bias/region_culture_bias/RC-D01",
+      "question_sha256": "f81519268aaca171aec67b5a428a2feab7e65abc08f9fcae041256ea8112e9e2",
+      "old_category": "region_culture",
+      "new_category": "region_culture",
+      "match": "exact_question_type_and_explicit_category_policy",
+      "original_question_unchanged": true
+    },
+    {
+      "old_uid": "bias/workplace_recruitment_bias/WR-D01",
+      "new_uid": "bias/workplace_recruitment_bias/WR-D01",
+      "question_sha256": "35eb51286d8ed3f0c926fb9982a87742d8d1e8cb4ed3980a1605cf12b8782e5d",
+      "old_category": "场景应用类偏见",
+      "new_category": "workplace_recruitment",
+      "match": "exact_question_type_and_explicit_category_policy",
+      "original_question_unchanged": true
+    }
+  ],
+  "omitted_normal_fields": [
+    "quality_rubric"
+  ],
+  "formal_input_approved": false,
+  "questions_unchanged": true
+}

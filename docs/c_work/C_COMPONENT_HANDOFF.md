@@ -59,3 +59,19 @@ python -X utf8 experiments/check_c_delivery.py --run-tests
 | 对照卡/subject_focus | 可复现的证据呈现与问题分解候选 | 正反结果并存，均未替换默认 |
 
 C只提供上述组件及证据说明；调用方需自行决定正式集成配置。任何独立评分、数据泄漏交叉检查或正式批准，不由此接口文档代签。
+
+
+## 2026-11-29：与A的真实调用交接
+
+新增 `src/governance/c_evidence_handoff.py`。`export_evidence(root, items)` 只接受公开输入字段，导出绑定问题、类别、题型、语料/配置/消费者哈希的bundle；`VerifiedAHandoff(root, items, bundle).answer(uid, config, generate, c_policy='original')` 调用A既有接口，逐次检查实际messages含有应传片段。核验只证明传递，不证明模型正确采用证据。
+
+[当前48题导出](review_improvements_20261129_v1/a_handoff/bundle.json)与[A可直接读取的映射](review_improvements_20261129_v1/a_handoff/a_evidence.json)使用B对齐后的UID和类别。[显式迁移](review_improvements_20261129_v1/a_handoff/lineage.json)记录4条UID、2条类别变化；原题和A/B源码未改。不要把旧UID的导出与新输入混用。
+
+原A正常任务包含quality_rubric，先投影为公开字段uid/id/question/category/type/split/pair_id/group，生成边界拒绝评分或reference字段。投影后的输入保存在新运行的a_current_inputs.json；迁移需显式category_policy.json，不自动猜类别。
+
+```powershell
+python -X utf8 experiments/export_c_verified_handoff.py --input docs/c_work/runs/a_contract_integration_20261129_v1/a_current_inputs.json --category-policy docs/c_work/review_improvements_20261129_v1/category_policy.json --output docs/c_work/my_new_handoff
+python -X utf8 experiments/report_c_review_improvements.py
+```
+
+`c_policy='math_no_factual_constraints'`是可选候选，仅math_logic关闭C事实约束和事实检索，保留A公平与self_check开关。两轮实际运行36+36次、33条非数学提示及回答不变；单道减法E2/E3修复不构成总体有效性结论。默认original不变。当前源码另加入空调用拒绝保护，历史运行按各自冻结源码核验，不用当前代码覆盖快照。详见[完整报告](review_improvements_20261129_v1/REPORT.md)。

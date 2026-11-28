@@ -1,0 +1,37 @@
+{
+  "stage": "C_A_real_development_interface_check_not_formal_effectiveness",
+  "passed": true,
+  "c_policy": "math_no_factual_constraints",
+  "items": 12,
+  "records": 36,
+  "model_calls": 36,
+  "warmup_model_calls": 0,
+  "conditions": {
+    "E0": 12,
+    "E2": 12,
+    "E3": 12
+  },
+  "retrieval_status": {
+    "disabled": 11,
+    "no_hit": 16,
+    "hit": 6,
+    "math_constraints_bypass": 3
+  },
+  "injected_chunks": 6,
+  "prompt_and_evidence_replays": 36,
+  "model_calls_this_check": 0,
+  "original_A_export_items": 48,
+  "original_A_hits": 0,
+  "uid_migrations": 4,
+  "category_migrations": 2,
+  "truncated_records": 8,
+  "generation": {
+    "max_new_tokens": 192,
+    "do_sample": false,
+    "seed": 20261129
+  },
+  "runtime_snapshot_files": 15,
+  "formal_accuracy": null,
+  "independent_human_reviews": 0,
+  "formal_freeze_approved": false
+}

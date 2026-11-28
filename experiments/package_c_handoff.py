@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 RUNS = ("expanded_v3", "controls_v3", "policy_comparison_v1", "demo_v1", "source_bound_v1", "structured_v1", "structured_prepare_v1",
         "balanced_materials_v1", "balanced_labels_cn_v1", "balanced_prepare_v1", "joint_batch_v1", "joint_batch_prepare_v1", "normal_route_v1",
         "anchor_diagnostics_v1", "evidence_first_v1", "nobel_scope_v1", "nobel_scope_followup_v1", "nobel_scope_followup_v2",
-        "evidence_binding_v1", "year_alias_v1", "subject_focus_v1")
+        "evidence_binding_v1", "year_alias_v1", "subject_focus_v1",
+        "a_contract_integration_20261129_v1", "a_math_route_20261129_v1")
 
 
 def verify_archive(path):

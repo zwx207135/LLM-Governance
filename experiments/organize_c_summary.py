@@ -65,9 +65,10 @@ def main():
     tests = read("test_results.json")
     v4 = json.loads((ROOT / "knowledge/build_manifest_v4.json").read_text(encoding="utf-8"))
     totals = inventory["totals"]
-    lines = ["# C分工已完成内容总览", "", "整理日期：2026-11-25。只汇总C自己的数据、知识库、抗幻组件、消融和故障分析。旧记录与不成功候选保留；开发成果不代表正式验收通过。", "",
+    lines = ["# C分工已完成内容总览", "", "整理日期：2026-11-29。只汇总C自己的数据、知识库、抗幻组件、消融和故障分析。旧记录与不成功候选保留；开发成果不代表正式验收通过。", "",
              "## 一眼看当前状态", "",
              "- 开发交付收尾说明与待核验事项：[C_CLOSEOUT](C_CLOSEOUT.md)。",
+             "- [最新实验复核与详细数据分析](review_improvements_20261129_v1/REPORT.md)：另新增72次C→A真实调用、两轮冻结重放和数学路由局部修复；旧16运行1316输出口径保持不变。",
              "- 新增组员25条试标的[C侧AI辅助稿](pilot_C_ai_v1/README.md)：CSV/Excel、逐条证据及原表快照已交付；等待C/D标签统一和独立真人复核，不计为新模型实验或正式评分。",
              "- [本轮缺口补充](closeout_supplement_20261125_v1/README.md)：日期旁注、时间故障分析、方法引文与使用说明、知识更新问答、C的5页研究页和A当前48条输入导出；全部无命中如实记录，正式接入仍待共同确认。",
              f"- 原题{audit['items']}条已完成结构与来源初审；22条不确定性探针不再把未证实的不存在断言当事实真值。",
@@ -111,7 +112,7 @@ def main():
                   "- `docs/c_work/runs/`：逐轮原始记录、配置、证据及源码快照；具体目录见实验清单。",
                   "- `docs/c_work/figures/`：自己的检索图PNG/SVG；运行目录中的材料诊断图是各轮诊断附件。",
                   "- [旧交接页快照](C_HANDOFF_history_20261124.md)：保留早期阶段叙述与历史协作工具入口；旧数字按当时版本解释。", "",
-                  "本次只是整理已有内容，没有新增模型实验，也没有改变原题、语料或历史回答。"])
+                  "历史16运行之外，11月29日另新增两个C→A开发运行共72次真实模型调用，单独统计；未改变原题、语料或历史回答。"])
     (FOLDER / "c_work_inventory.json").write_text(json.dumps(inventory, ensure_ascii=False, indent=2), encoding="utf-8")
     (FOLDER / "C_HANDOFF.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(json.dumps({"runs": inventory["run_directories"], **totals, "tests": tests["tests_run"]}, ensure_ascii=False))

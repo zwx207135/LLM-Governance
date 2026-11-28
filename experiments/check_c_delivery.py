@@ -4,6 +4,7 @@ import contextlib
 import csv
 import io
 import json
+import os
 import sys
 import unittest
 from pathlib import Path
@@ -28,11 +29,26 @@ from experiments.check_c_component_contract import check as check_component
 from experiments.report_c_subject_focus import verify as verify_subject_focus
 from experiments.check_c_pilot_review import check as check_pilot
 from experiments.check_c_supplement import check as check_supplement
+from experiments.report_c_review_improvements import analyze as analyze_review_improvements
 from src.evaluation.review_metrics import fingerprint
 from src.governance.evidence_policy import EvidencePolicy
 from src.governance.retrieval import LocalRetriever
 from src.evaluation.reconciliation import reconcile
 from src.utils.experiment_io import latest_records, read_records, sha256_file
+
+
+@contextlib.contextmanager
+def utf8_test_children():
+    """Parent -X utf8 is not inherited by Windows subprocesses; scope it to tests."""
+    previous = os.environ.get("PYTHONUTF8")
+    os.environ["PYTHONUTF8"] = "1"
+    try:
+        yield
+    finally:
+        if previous is None:
+            os.environ.pop("PYTHONUTF8", None)
+        else:
+            os.environ["PYTHONUTF8"] = previous
 
 
 def verify_review_state(folder):
@@ -183,7 +199,8 @@ def main():
     args = parser.parse_args()
     folder = ROOT / "docs/c_work"
     if args.run_tests:
-        result = unittest.TextTestRunner(verbosity=1).run(unittest.defaultTestLoader.discover(str(ROOT / "tests")))
+        with utf8_test_children():
+            result = unittest.TextTestRunner(verbosity=1).run(unittest.defaultTestLoader.discover(str(ROOT / "tests")))
         checks = {"tests_run": result.testsRun, "failures": len(result.failures), "errors": len(result.errors),
                   "skipped": len(result.skipped), "passed": result.wasSuccessful()}
         (folder / "test_results.json").write_text(json.dumps(checks, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -213,6 +230,7 @@ def main():
     revision_index = verify_revision_index(folder / "revision_index_v1")
     component_contract = check_component()
     _, subject_rows = verify_subject_focus(folder / "runs/subject_focus_v1")
+    review_improvements, _ = analyze_review_improvements()
     result = {"status": "development_artifacts_checked_human_review_pending", "passed": True,
               "tests_executed_this_check": args.run_tests, "tests": checks,
               "original_runs_verified": ["expanded_v3", "controls_v3", "policy_comparison_v1"],
@@ -232,6 +250,7 @@ def main():
               "C_subject_focus": {"records": len(subject_rows), "frozen_replays_verified": True, "formal_accuracy": None},
               "C_pilot_AI_draft": check_pilot(),
               "C_closeout_supplement": check_supplement(),
+              "C_review_improvements": review_improvements,
               "note": "No new inference; this checks development artifacts, not final acceptance or effectiveness."}
     (folder / "delivery_check.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=2))
