@@ -117,7 +117,7 @@ def main():
     FOLDER.mkdir(parents=True, exist_ok=True)
     (FOLDER / 'verification.json').write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
     (FOLDER / 'e3_verification.json').write_text(json.dumps(e3, ensure_ascii=False, indent=2), encoding='utf-8')
-    lines = ['# E3实验组结果分析报告', '',
+    lines = ['# E3实验组结果分析报告（12题接入检查）', '', '新增题集的主要结果见[514题E3报告](../e3_expanded_20261129_v1/REPORT.md)。本页保留较早的12题检查，不与新运行合并统计。', '',
              '2026年11月29日｜基于已完成的开发实验｜通俗说明版', '',
              '**E3把“减少偏见的提醒”和“查资料、核对事实的办法”一起用上了。实际结果是：它能在部分有资料的题上答对，但还不能稳定地避免偏见和编造，普通题也会答错。** 这份报告以E3本身的回答为主，其他组只在解释变化时作对比。', '',
              '## 1. E3这组做了什么？', '',

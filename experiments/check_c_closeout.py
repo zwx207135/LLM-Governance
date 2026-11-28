@@ -18,7 +18,8 @@ from src.utils.experiment_io import sha256_file, stable_hash
 ACTIVE = ("README.md", "C_PROGRESS.md", "docs/c_work/C_HANDOFF.md", "docs/c_work/C_ONLY_STATUS.md",
           "docs/c_work/C_COMPONENT_HANDOFF.md", "docs/c_work/C_EVIDENCE_USE.md", "docs/c_work/C_SUBJECT_FOCUS.md",
           "docs/c_work/C_NOBEL_SUPPLEMENT.md", "docs/c_work/C_FAILURE_EVIDENCE.md", "docs/c_work/C_CLOSEOUT.md",
-          "docs/c_work/review_improvements_20261129_v1/REPORT.md")
+          "docs/c_work/review_improvements_20261129_v1/REPORT.md",
+          "docs/c_work/e3_expanded_20261129_v1/REPORT.md")
 
 
 def check():

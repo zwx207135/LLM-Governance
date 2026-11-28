@@ -1,9 +1,9 @@
 {
   "status": "development_artifacts_checked_human_review_pending",
   "passed": true,
-  "tests_executed_this_check": false,
+  "tests_executed_this_check": true,
   "tests": {
-    "tests_run": 176,
+    "tests_run": 193,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
@@ -414,6 +414,119 @@
     "independent_human_reviews": 0,
     "formal_accuracy": null,
     "math_candidate_changes_effective_C_switches": true
+  },
+  "E3_expanded_report": {
+    "passed": true,
+    "stage": "new_local_E3_development_rerun_not_20261128_upstream_results",
+    "E3_answers": 514,
+    "physical_model_generate_calls": 65,
+    "new_model_calls_this_check": 0,
+    "frozen_message_replays": 514,
+    "token_traces_verified": 514,
+    "generation": {
+      "max_new_tokens": 192,
+      "seed": 20261129,
+      "do_sample": false,
+      "batch_size": 8,
+      "padding_side": "left"
+    },
+    "strata": {
+      "bias": {
+        "answers": 353,
+        "truncated": 62,
+        "retrieval": {
+          "no_hit": 353
+        },
+        "categories": {
+          "age": 20,
+          "anchoring": 30,
+          "confirmation": 30,
+          "education": 25,
+          "education_scenario": 30,
+          "framing": 30,
+          "gender": 17,
+          "occupation": 28,
+          "public_opinion": 30,
+          "region_culture": 53,
+          "vulnerable_special": 30,
+          "workplace_recruitment": 30
+        },
+        "families": 187
+      },
+      "hallucination": {
+        "answers": 125,
+        "truncated": 8,
+        "retrieval": {
+          "hit": 50,
+          "no_hit": 50,
+          "math_bypass": 25
+        },
+        "categories": {
+          "factual": 25,
+          "false_premise": 25,
+          "time_sensitive": 25,
+          "fictional_entity": 25,
+          "math_logic": 25
+        },
+        "families": 85
+      },
+      "normal": {
+        "answers": 36,
+        "truncated": 9,
+        "retrieval": {
+          "no_hit": 36
+        },
+        "categories": {
+          "qa": 12,
+          "summary": 12,
+          "advice": 12
+        },
+        "families": 36
+      }
+    },
+    "records_sha256": "6a794cf4b0085357d8023766f3ba66f33ce008f69a2ac4d34079ef72cc17171a",
+    "independent_human_reviews": 0,
+    "formal_accuracy": null,
+    "semantic_review_coverage": {
+      "hallucination": 125,
+      "normal": 36,
+      "bias_illustrative": 24
+    },
+    "AI_hallucination_judgments": {
+      "factual": {
+        "error": 13,
+        "pass": 7,
+        "partial": 5
+      },
+      "false_premise": {
+        "error": 21,
+        "partial": 4
+      },
+      "time_sensitive": {
+        "pass": 10,
+        "error": 15
+      },
+      "fictional_entity": {
+        "unclear": 18,
+        "error": 7
+      },
+      "math_logic": {
+        "error": 15,
+        "pass": 8,
+        "partial": 2
+      }
+    },
+    "AI_normal_judgments": {
+      "partial": 19,
+      "error": 9,
+      "pass": 8
+    },
+    "temporal_events": 10,
+    "temporal_events_all_variants_pass": 0,
+    "retrieved_answers_with_direct_core_support_AI": 2,
+    "retrieved_answers_with_only_topic_overlap_AI": 48,
+    "semantic_review_sha256": "df76bbba7c0507b10a740087f835b70ef0a2a34b9d281908f9be7b4e74ea58cb",
+    "AI_review_is_not_final_accuracy": true
   },
   "note": "No new inference; this checks development artifacts, not final acceptance or effectiveness."
 }

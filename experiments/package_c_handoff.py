@@ -10,7 +10,7 @@ RUNS = ("expanded_v3", "controls_v3", "policy_comparison_v1", "demo_v1", "source
         "balanced_materials_v1", "balanced_labels_cn_v1", "balanced_prepare_v1", "joint_batch_v1", "joint_batch_prepare_v1", "normal_route_v1",
         "anchor_diagnostics_v1", "evidence_first_v1", "nobel_scope_v1", "nobel_scope_followup_v1", "nobel_scope_followup_v2",
         "evidence_binding_v1", "year_alias_v1", "subject_focus_v1",
-        "a_contract_integration_20261129_v1", "a_math_route_20261129_v1")
+        "a_contract_integration_20261129_v1", "a_math_route_20261129_v1", "e3_expanded_20261129_v1")
 
 
 def verify_archive(path):
@@ -51,6 +51,9 @@ def main():
     for folder in ("src", "experiments", "tests", "configs", "knowledge", "datasets"):
         files.extend(p for p in (ROOT / folder).rglob("*") if p.is_file() and p.suffix in (".py", ".json", ".md"))
     documents = ROOT / "docs/c_work"
+    # The expanded inputs' tests bind upstream provenance/history files as well.
+    for folder in (ROOT / 'docs/testset_audit', ROOT / 'docs/hallucination_final'):
+        files.extend(p for p in folder.rglob('*') if p.is_file() and p.suffix in ('.json', '.md', '.csv'))
     files.extend(p for p in documents.rglob("*") if p.is_file() and "runs" not in p.relative_to(documents).parts and
                  (p.suffix in (".py", ".md", ".json", ".csv", ".png", ".svg", ".xlsx", ".mjs", ".pptx", ".bib") or
                   p.suffix == ".txt" and p.name.startswith("requirements-c-") or

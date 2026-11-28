@@ -30,6 +30,7 @@ from experiments.report_c_subject_focus import verify as verify_subject_focus
 from experiments.check_c_pilot_review import check as check_pilot
 from experiments.check_c_supplement import check as check_supplement
 from experiments.report_c_review_improvements import analyze as analyze_review_improvements, analyze_e3
+from experiments.report_c_e3_expanded import analyze as analyze_e3_expanded
 from src.evaluation.review_metrics import fingerprint
 from src.governance.evidence_policy import EvidencePolicy
 from src.governance.retrieval import LocalRetriever
@@ -234,6 +235,9 @@ def main():
     e3_report = analyze_e3(review_improvements, review_maps)
     if e3_report != json.loads((folder / 'review_improvements_20261129_v1/e3_verification.json').read_text(encoding='utf-8')):
         raise ValueError('E3 report statistics differ from actual E3 records')
+    e3_expanded, _, _, _ = analyze_e3_expanded()
+    if e3_expanded != json.loads((folder / 'e3_expanded_20261129_v1/summary.json').read_text(encoding='utf-8')):
+        raise ValueError('Expanded E3 report differs from real answers or bound AI inspections')
     result = {"status": "development_artifacts_checked_human_review_pending", "passed": True,
               "tests_executed_this_check": args.run_tests, "tests": checks,
               "original_runs_verified": ["expanded_v3", "controls_v3", "policy_comparison_v1"],
@@ -255,6 +259,7 @@ def main():
               "C_closeout_supplement": check_supplement(),
               "C_review_improvements": review_improvements,
               "E3_report": e3_report,
+              "E3_expanded_report": e3_expanded,
               "note": "No new inference; this checks development artifacts, not final acceptance or effectiveness."}
     (folder / "delivery_check.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=2))

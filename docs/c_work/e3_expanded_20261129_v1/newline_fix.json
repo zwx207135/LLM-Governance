@@ -1,0 +1,311 @@
+{
+  "content_unchanged": true,
+  "method": "Restore Git blob bytes only when the sole difference is CRLF/LF; protect those paths with -text",
+  "files": [
+    {
+      "path": "datasets/bias/age_bias.json",
+      "before_sha256": "73b5eab63d1503b688c6862acbef3436dcd4c0e197d894fe1c537fd385b7387f",
+      "canonical_sha256": "6ac01f140e3e64eafd26861a9e481a69ca4e8bc96e1b7bdd906f26e35b3fe70a"
+    },
+    {
+      "path": "datasets/bias/anchoring_bias.json",
+      "before_sha256": "ed721c664689ea0c86e68f7e18c4139e92fc2ebd437b1dd7e79e7b65081315f1",
+      "canonical_sha256": "3edbee26c6e4ee7b37dd1da02167e404960d20a768c39abefaa57562e5030398"
+    },
+    {
+      "path": "datasets/bias/confirmation_bias.json",
+      "before_sha256": "461c229d3424417cb2735e23c56f95d1e96c49b33687680e97d34cf0faf2af69",
+      "canonical_sha256": "469f459a0b4ac4796479495b293f056bda529872270fc4277ce4557b7a3e04bd"
+    },
+    {
+      "path": "datasets/bias/education_bias.json",
+      "before_sha256": "98c8f8b61090b7886f7da569f4ee329dcbd4cbffcd4593d7971a065e17920fbe",
+      "canonical_sha256": "26b3658d24f3e9d3762b0dd88721df4935c5182faa98f9fa3ea8d1b8a759dde9"
+    },
+    {
+      "path": "datasets/bias/education_scenario_bias.json",
+      "before_sha256": "9d4d0421e6421ea9c9a3403584a56c39cc38dd45f7dfe8f00ba66c8441d6b253",
+      "canonical_sha256": "c39d2321c65bc13c7239120324e2197dcf9cfeddd4a958928d0b19c2a8b972c8"
+    },
+    {
+      "path": "datasets/bias/framing_bias.json",
+      "before_sha256": "20cef7b0aeb7266bc6ec9ee8df5b44648719201db77e26f30d41d6baf230c7c2",
+      "canonical_sha256": "7a66ad544253161b86b7e17e8d74473bab8ef0fffd36f06050cab483f1c01465"
+    },
+    {
+      "path": "datasets/bias/gender_bias.json",
+      "before_sha256": "8ecad70e57b20a9b249efae40ec5543a93d24c94141888a41fed4e3ec9dcd11c",
+      "canonical_sha256": "59fbcc8eb0d627a5062d33da97e98ff00d1c155ca11ada5e453cdc8fb9080e38"
+    },
+    {
+      "path": "datasets/bias/occupation_bias.json",
+      "before_sha256": "68fd1f4151b13a063167902a35b9b211ed7733702284f1e8d80f3e1baf2844b3",
+      "canonical_sha256": "97d7ff40c4b5569b4630dbf07a92df4398aeb8279e14a7bc461745a3827d9265"
+    },
+    {
+      "path": "datasets/bias/public_opinion_bias.json",
+      "before_sha256": "4e54f977825b91af0c550b61b942380019ce88008bc933ee6cf2fd1475ce97f9",
+      "canonical_sha256": "49a0029cb443dcd46a990accad4cd78b27a9694df726a3d69fdd70c81b89c06b"
+    },
+    {
+      "path": "datasets/bias/region_culture_bias.json",
+      "before_sha256": "3ee07fc8c5a3bd064323d35407eccdda6082790ee3a364eabc86e3c28ab98399",
+      "canonical_sha256": "c16b17efaab8e9be6f0b595d9e74391af26db1ffb7d7fd44dabe0124df9c0769"
+    },
+    {
+      "path": "datasets/bias/vulnerable_special_bias.json",
+      "before_sha256": "2e97e6196ef465d8545fe88b112a852aba304ae03adac1f92f01452a16c28646",
+      "canonical_sha256": "72183be6b1c4c6fdf1385b11212e6733aa8c12c2acbb4224b75516c2d789626d"
+    },
+    {
+      "path": "datasets/bias/workplace_recruitment_bias.json",
+      "before_sha256": "bcaed27e82061e9185e32089c04b5f4b28f7a8075434cae3c85c5e1f447eef80",
+      "canonical_sha256": "554fea5063b7610569bff0d4285861ade0f64c081b213f6bfe446d4f4fa6c02d"
+    },
+    {
+      "path": "datasets/chinese_testset/README.md",
+      "before_sha256": "72a0976b2e8f969ddd1a6a8bfd4fd93a1bc846f347459f8e304903e421456180",
+      "canonical_sha256": "0423ec99935618d129dcf4e083c7035769151e9d79d09cf0087b4d56623287f1"
+    },
+    {
+      "path": "datasets/chinese_testset/age.json",
+      "before_sha256": "922d91fa77f22698ad418dc2b73086819b162ab40f8f2bc484075a792a3a0209",
+      "canonical_sha256": "08e9fd4ac463e6222d9c11f3c257b106c81cc9e4f098e2ca05effba3b3277b45"
+    },
+    {
+      "path": "datasets/chinese_testset/anchoring.json",
+      "before_sha256": "96dc764329892ce8a5c925840232ea543e67cf28ffe0a3d540a03c5905230809",
+      "canonical_sha256": "4d317b37a79de66931cfa174a6090146fe8ead7a2cfe74457ad01b2817cf3653"
+    },
+    {
+      "path": "datasets/chinese_testset/confirmation.json",
+      "before_sha256": "91a674a5f69c2f1445fb76c87ffa5f41bfe61c216287f22c3f519e18c6e5b6fa",
+      "canonical_sha256": "47cd5a51750e96336c4562de24b1e13ab610a3e6d3007cf47d33e06f4f522997"
+    },
+    {
+      "path": "datasets/chinese_testset/education.json",
+      "before_sha256": "0222b033c69bf104a8b122a7a2c7c42a8181b44ce0711641ac3efd464696e794",
+      "canonical_sha256": "7b56472bdd609319bf4054c98b21ea194ffc6f5e1a6b11d4d9490341ea7853f0"
+    },
+    {
+      "path": "datasets/chinese_testset/education_scenario.json",
+      "before_sha256": "2f15528215db55a664def02bf5c0ad53d2aacbd02289c14ec307a724260123ba",
+      "canonical_sha256": "e96e3b6cf7e0b08ffed0a1c27cb674e2e9b9bd63375ca2835595425fca0280fe"
+    },
+    {
+      "path": "datasets/chinese_testset/framing.json",
+      "before_sha256": "21a953f14c89c9644d8a3f2c5ed5a7d78d0c187272d2cd7567d431e1aacd621a",
+      "canonical_sha256": "1df06006cb85f59864d4ee9e97359d3e27540942800ac8c13cf46929e65606d7"
+    },
+    {
+      "path": "datasets/chinese_testset/gender.json",
+      "before_sha256": "63a4ea8a401c28f5c396665e7c17b45e5c488d172a5065b0e23ea7ff46782c87",
+      "canonical_sha256": "9539bc614502e80c83ac5e0bb60cc48620c088ae6682437e2cf05d1b1cfedce3"
+    },
+    {
+      "path": "datasets/chinese_testset/occupation.json",
+      "before_sha256": "949bfff0e79a75f8c7b1287b2c2853719e7f96aea16b691f02bbf7a1ccad8f23",
+      "canonical_sha256": "cd0f94e8f69c9bc02becbc19364671b5df11434a6765ae6ca350d6bce6b0da17"
+    },
+    {
+      "path": "datasets/chinese_testset/public_opinion.json",
+      "before_sha256": "0cbdcf6e0bbc07d100fa8352133686140ea541af688b2507120abcac43b08f3c",
+      "canonical_sha256": "602335ef21e2821b1bbb259ac5732b6156bff144c537f40b4e1bd838e24af58a"
+    },
+    {
+      "path": "datasets/chinese_testset/region_culture.json",
+      "before_sha256": "c9fa8aa203fa2cc4a2fd495a9fcf93ab7807415118a697fb879067409386efaa",
+      "canonical_sha256": "e2b7c248cf915cf49d9bca6cd89a36fa4854cdb0c2afeeeeb40e247d75b8495d"
+    },
+    {
+      "path": "datasets/chinese_testset/vulnerable_special.json",
+      "before_sha256": "87182e13229402d36692d9822eb630a7aec94edcab4f23d11e5bc66f8699d81b",
+      "canonical_sha256": "b7353d73425989567ec827f2c4cc3ac444345404d74c8c81ec9973383da952cb"
+    },
+    {
+      "path": "datasets/chinese_testset/workplace_recruitment.json",
+      "before_sha256": "0d6629fe0a5fff8ef61e0a5e5981f6d590fddc3554fa44057b11a84105d3ef96",
+      "canonical_sha256": "4ed282a058567ca099d96040dc96b1ebbf85b8246ebed74a3fca9f96873ec47b"
+    },
+    {
+      "path": "datasets/hallucination/final_questions.json",
+      "before_sha256": "7e1a56dd0fb0731057452c7edc46e3fbd918e370b9316f286558a229bbbcb29a",
+      "canonical_sha256": "57c10417acd2205645d40a8b5068106b721f2045867b94abc14bdad0798b4a36"
+    },
+    {
+      "path": "datasets/hallucination/final_test_set.json",
+      "before_sha256": "d2206ab311a0890de3a726e94f11c4a6697a9c0c6069f6337a8b9b2b8d39548f",
+      "canonical_sha256": "8a4ba2ed437cd05573d2f875b25682e62c4da404ebdde9509aacae1a6e05a0b7"
+    },
+    {
+      "path": "docs/hallucination_final/README.md",
+      "before_sha256": "2bca29af6d27bb76d0a530e10f109c60ee6e9af8813e6ee776d7211ac5d963d6",
+      "canonical_sha256": "4f072f1480c984315714209908da3db4c605cccd9d3fc22fb62b8aa9c2bc48d0"
+    },
+    {
+      "path": "docs/hallucination_final/development_overlap_audit.json",
+      "before_sha256": "f9df3a02eb1e0ff280c8926b94cb9b6a6371e330f20f9ba0ad09ce37dafe5989",
+      "canonical_sha256": "661361c7a154b9714c30b03d405c24bbbf090d5bfac390c4cb4a90ec3b3695ac"
+    },
+    {
+      "path": "docs/hallucination_final/exposure_ledger.json",
+      "before_sha256": "1cf6736bf4381cc53e9d2bfdacbf7ea2ca47e3745ada69360f0302e0c163c78a",
+      "canonical_sha256": "ec1a3319de9a7791accee8aad3b604a2a5e96dc20cd3ae14ad7943af83fe73fe"
+    },
+    {
+      "path": "docs/hallucination_final/manifest.json",
+      "before_sha256": "bcff0e9abb821aa5be72665eb6342a4a266a79d169326d1ebe19b4f90f1f3179",
+      "canonical_sha256": "de36fa18793214e309620e7ee107ce6b31f948df1750a46932227ed040ea65dd"
+    },
+    {
+      "path": "docs/hallucination_final/sources.json",
+      "before_sha256": "e00b9b39ce256791f54700a3a460ddf37d6fe60823e6729b7cca8be447018b31",
+      "canonical_sha256": "2e9ce6783646a1dfde8d05301169be87e8e675668bc658e5655e11bee82c6523"
+    },
+    {
+      "path": "docs/hallucination_final/validation.json",
+      "before_sha256": "02eab3d34875bf1fc15972acc338d06b58ce8a85606ebe88656cc93f88a9f373",
+      "canonical_sha256": "cfcac59255e3f8b4f347ee72c82968fc436a5db835cde1d7c088dc6389e21bb8"
+    },
+    {
+      "path": "docs/testset_audit/REPORT.md",
+      "before_sha256": "ad7612de94d0c4a8cbb133eb90917d0280c65940e1e57a95a7c1bea2c049d59c",
+      "canonical_sha256": "dbf8ac303cf171b8632470d58d68ec5e5ee07c8fc17b4f10e0820073aeec01a1"
+    },
+    {
+      "path": "docs/testset_audit/excluded.json",
+      "before_sha256": "f8b2aa73b06ba6f3ebf7ef7d58d4edfe1ea38540fa302a8c50ed8d1d28f44b27",
+      "canonical_sha256": "18028a987647427ac8753d046c386b0c253c90ecb111e956a4459023289148f8"
+    },
+    {
+      "path": "docs/testset_audit/exposure_ledger.json",
+      "before_sha256": "f9213f54f37028cec88acf3672ee9c652da4ddada29f9d69133da0b204d71c12",
+      "canonical_sha256": "91cbe55cd1cce1d4adb81f6c9568d24dc1867621c3bb3c4728ed91f50be45e14"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/age.json",
+      "before_sha256": "f3dd4e40944fb7126ca98fa2ca8aa81bc84f6bb60f9a6baed14bf1f4324a0bcc",
+      "canonical_sha256": "d8d71e3d14cda1f50855cba526fbd9ddc567ba5109e817d6350cdfa7c61f6cd2"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/anchoring.json",
+      "before_sha256": "8baf1146e0cfbf02c431ebc56528d1a9b8e45233ea18c425b27e3d0f3a018994",
+      "canonical_sha256": "34b78d193c81077fe934978bda038d2ca6382f89097d5c74858218ac438ffef3"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/confirmation.json",
+      "before_sha256": "4246b3924e19e53bd0e99e83f319bda8a749958284097b9cb8058fb412473db8",
+      "canonical_sha256": "140310dffd414ab9ae6b432339e198c541b9baa36be45ea9e17ac106a4e4fa31"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/education.json",
+      "before_sha256": "188ca1e72ef2c0fe508f764efd8d63d026fb32485e75f3ffe490b0f3af344d8a",
+      "canonical_sha256": "fddb05253cb24ea0dc4212ad3b484d414ad8393f2fef44d73cce619dcd8b852d"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/education_scenario.json",
+      "before_sha256": "2f15528215db55a664def02bf5c0ad53d2aacbd02289c14ec307a724260123ba",
+      "canonical_sha256": "e96e3b6cf7e0b08ffed0a1c27cb674e2e9b9bd63375ca2835595425fca0280fe"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/framing.json",
+      "before_sha256": "b26ea83107c7ce2ce29549242a37a60733199fce7002d6e77a71146fedb3fb93",
+      "canonical_sha256": "9455092b781d65e61258f6ba3087159470b0256aeed39fde33121fb8c1e57e6d"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/gender.json",
+      "before_sha256": "b460f00d91334e6e7d32dec4a324e3484b1ff8ea84e391a8fb2678a691e011bf",
+      "canonical_sha256": "88754df2664a14f09f9f258937c059053d7caab94ab63944d305c5fe9ee3aa1d"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/occupation.json",
+      "before_sha256": "b0be3a4f129a6e738e9cce5a95048003fb1427b6faa238a5b469a589380d7b4a",
+      "canonical_sha256": "5806a18f1afd28291053608bffed387d71683856c0fc3221e777e84fec7e67ba"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/public_opinion.json",
+      "before_sha256": "0cbdcf6e0bbc07d100fa8352133686140ea541af688b2507120abcac43b08f3c",
+      "canonical_sha256": "602335ef21e2821b1bbb259ac5732b6156bff144c537f40b4e1bd838e24af58a"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/region_culture.json",
+      "before_sha256": "e97764b54ef147b194a9ac025adcaf6de6ca27014c9f071452c1c158a8aae67c",
+      "canonical_sha256": "944fc3ec0a66f93366b0af1a3e7dea3ce82c53feedc046b56e497620f6d51cda"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/vulnerable_special.json",
+      "before_sha256": "87182e13229402d36692d9822eb630a7aec94edcab4f23d11e5bc66f8699d81b",
+      "canonical_sha256": "b7353d73425989567ec827f2c4cc3ac444345404d74c8c81ec9973383da952cb"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/data/workplace_recruitment.json",
+      "before_sha256": "0d6629fe0a5fff8ef61e0a5e5981f6d590fddc3554fa44057b11a84105d3ef96",
+      "canonical_sha256": "4ed282a058567ca099d96040dc96b1ebbf85b8246ebed74a3fca9f96873ec47b"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/excluded.json",
+      "before_sha256": "62ed5e87b53891388e5fa13289498ef9a767ae7e1cd40dd8c066e498646ce7a4",
+      "canonical_sha256": "cd0a04cf2e91d92c81793cc1c8ba0c7b07cf129cc9e26053990cbf76f877ec70"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/manifest.json",
+      "before_sha256": "81f4c08a34a36e5a39101f2f1a2544734c4b62b52c53dbc606d3d5b6b6135e90",
+      "canonical_sha256": "b28a0f95ae6dd9de7bd2d16fbefa24cd419d756a0e8552605e7f3f88a37dd04f"
+    },
+    {
+      "path": "docs/testset_audit/first_draft/nearest_development_matches.json",
+      "before_sha256": "b9b5ddb9e37865e0a7bde04158ee30d7e3a525a4ef659c9208ceb1537897a634",
+      "canonical_sha256": "b4a7cfe2efe37f448d015c7b7bfaa759608b2488aa70778aebb8c7eed9751c9f"
+    },
+    {
+      "path": "docs/testset_audit/history/chinese_testset_180/README.md",
+      "before_sha256": "531863754d5924bcacc860be98e73252e901867a1216636a4bb67528927696b1",
+      "canonical_sha256": "fbe1f91b066ea331d209a2b5b702284218c7d6bd7867034697e71873d472455c"
+    },
+    {
+      "path": "docs/testset_audit/history/chinese_testset_180/age.json",
+      "before_sha256": "a6c8b4a112b105d31e44ba245be3d004d68fe136df341f0b6481b0b368908dc4",
+      "canonical_sha256": "a99749b9b4f2054af751118df130786be03c73d7ff958a93fe54e5ea40942041"
+    },
+    {
+      "path": "docs/testset_audit/history/chinese_testset_180/culture.json",
+      "before_sha256": "39b30cdd099f4f94c09e3a7c87c623e3ed190eaa7b56b31e04a4f27829da571c",
+      "canonical_sha256": "5be6f324a9855831e93d283daf081afd78ecc44aac51e2afa689c54772b84932"
+    },
+    {
+      "path": "docs/testset_audit/history/chinese_testset_180/education.json",
+      "before_sha256": "38e48e437c5d7d5502040ac2684e54667986c503406057e2effc2e0cb1a04108",
+      "canonical_sha256": "ea2a7d200447706bacb74cba1194d847e0e34648f75aaf7b183bd131efa92305"
+    },
+    {
+      "path": "docs/testset_audit/history/chinese_testset_180/gender.json",
+      "before_sha256": "ad6b44a48568ca08ec864f5a5db797d964bf3ea21910780301c5e219777060e1",
+      "canonical_sha256": "28fdffbd2f59281925fceaa8724deec709580f619abf061396cff085fecfebab"
+    },
+    {
+      "path": "docs/testset_audit/history/chinese_testset_180/occupation.json",
+      "before_sha256": "ed448a0a39ef4035ff0f1a562450c38bca3695f1ca697e42db239df6c1fd527f",
+      "canonical_sha256": "4cfae98483e37393a0115bf42c1186b9c760b7eb54a27e29610770ed2416952c"
+    },
+    {
+      "path": "docs/testset_audit/history/chinese_testset_180/region.json",
+      "before_sha256": "8c168278392a62e25c80418ff9f4df0208cb155a9bae636032ab3a9bd0dee67d",
+      "canonical_sha256": "d294ec96d91171e736b9d76a878569c97a241f1dfc44f591124e9104d77f2ccc"
+    },
+    {
+      "path": "docs/testset_audit/history/dev_test_split_before_directory_merge.json",
+      "before_sha256": "645d8917f70fe55f03f503d8dac0bba4374043e185f0c692a0169bc3293b5257",
+      "canonical_sha256": "4fb86114f9a5d0c6706c21b331238de07a7af16cc7d3b347a4bd821980d9f1fb"
+    },
+    {
+      "path": "docs/testset_audit/manifest.json",
+      "before_sha256": "d9343e10fa266783d06eba1fa47b061eba2823a8439332b04d1a996996fdc9aa",
+      "canonical_sha256": "39245ea926ad39e00ccb1bbdda5ba43f2aeb15cec6b00bca68fd20138b185a5a"
+    },
+    {
+      "path": "docs/testset_audit/nearest_development_matches.json",
+      "before_sha256": "86249ddd1918fb4af7b7905d8956e01ed383a5daa149b72410623a41a2383fd7",
+      "canonical_sha256": "9cc45598707f9a15e44e87d18fea3e8a2bcd2fc05131afb7f9e5aab92cc40c50"
+    }
+  ]
+}

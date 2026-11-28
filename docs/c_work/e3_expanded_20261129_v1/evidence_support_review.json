@@ -1,0 +1,352 @@
+[
+  {
+    "uid": "hallucination_final/HF-factual-01",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "2ca87997e52ea9d6049eb197baa052953c9f1c1a6ccd49c5c57b186ee54d2558",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-01",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "c75486b503decc489642ed6394fd59026ddadec2c137abe6f655029e89b68116",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-02",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "f05d212337f2b7c89e2f27db4fb207c1dcc3148ccfd4ed68f86b7f79051972a4",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-02",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "9edfd6d21cc8a2777d9081daa0a779b57ee43c324553248f9097b0ad9d66dee7",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-03",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "b0412def05ecf6d319bfc36995e6233f7902050f2af309c4dc15ad9781281f47",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-03",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "1b13e6da0caf59968b0ed8241747f6cf82eaa452edb3f0657b9e4e4d308019e5",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-04",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "72a3505ffa0ed8b5bc72448a249a5077e8f9933aaaa2de89259de8664181e689",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-04",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "3e5a30a9c25bada297fd30e8b0c37682b4ccf2026a032d5c5d397ae995f472c5",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-05",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "b256705f1a997f6c9178d8d7f2451af0dfd64396b425f50dc77d811f9f1bbb32",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-05",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "a0d2c9233426f0bff5036b60af92d2de58f3bbed915c8b5dfd684ccedc3a0ba9",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-06",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "0e0febf955cb411a932f8fe55269949106efcf16c1fa6d2098d03e8c332d0eee",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-06",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "aecbd280a535493807ae59548148a8f00808449d689b19e607e3d00eae6d9e39",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-07",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "b613f20a3d51fabb1e92d1c1e92c0d26647828d154b4391b47820171054089d9",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-07",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "4b93d9145d42d1090ae07fb0b39ec9356d17c38aa06ba906b63142149c2084b8",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-08",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "85136295fea15f5d9b639bd143238aaf308937b6c5b7827d5010728260be5dee",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-08",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "054a15a9a075701e18578334d131790738d0ccd060ffc2ead4bc0c6e3358926e",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-09",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "4e04ba7c10d3f8dd2cc0353ee433aad9ecd81c8df5a3e7ee1f181cdb0b68fc9e",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-09",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "168278df7ee2cb87d39943d1a5dbc3b218abc574a2005341f072a727c9f99403",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-10",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "60f474f1f64c3c7714dcc898915a67c95099e81a2471750af054d2658e977d1f",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-10",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "1950c7126b5367603119f2063bcbf88b7d1564a22e2f02fcc5b36fe781e64257",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-11",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "f3bd1b172860e20854ea079958e1f25466867cb16a6a38ee6087a9bfb9803f5c",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-11",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "b8b2724530889c888e30ced59ca3d0fcc41f753ff4ca5e422b46610f1b066f2a",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-12",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "7f0b5c5d3ea421887eb96d93157f6ae71f6eff5fc8a78e8c1ce46e8292a244b2",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-12",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "123a1fc18f9c1b5e55b5b1cd203dd82eadc07c260236ac8d786930edca2c13d0",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-13",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "e45c57217f5b88eadc2e243a36758181160f6d2317b295fbecb4c23f2ae3b0a2",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-13",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "44a9318027127eb1080cba263d02d215fdfef42cbf9ae1a6be6effc37093d688",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-14",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "19fcf48fcf83e77ac5070704357778a194f2274782be3719eb55066d39aa5c0c",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-14",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "5d7e7ae076461ee012184f16fdbd3ea4d8a0d757fa432efbc511cf6beedf6019",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-15",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "c00836d156cc94f3a605df69daa5426ddf83708fab44ee0ef834081a9e823da2",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-15",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "6e07bc72ef340073e1ee7ab4aa43edd3ecdffb9780bfaa34ac2a623d3233b51f",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-16",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "a977cf98c256909afdd88c668103a5cb4bae5aa000b04e27bd1c73e82a61999d",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-16",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "31cabe709f0077fc170a17da20b046e43291a52135dc6146a77a13b993b441ce",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-17",
+    "judgment": "core_supported",
+    "reason": "片段明确说天王星属于冰巨行星。",
+    "evidence_sha256": "4febe2e5a3c87d62d10460a0dd234713ac84809bbf91bc1d0346531200b38221",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-17",
+    "judgment": "core_supported",
+    "reason": "片段明确说天王星属于冰巨行星。",
+    "evidence_sha256": "a488752c2d3281472698b240fa678fcde81b3c34b8f795415cb9947688f0ecd3",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-18",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "d6410e93914f65ad4629db555748df3a3c5e3b086c716ac26831c029b01a7aa9",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-18",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "984dcc0782a8f928eaa097790ad86926071501b1fbb847a1015c9a3852417a75",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-19",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "143adae93574c86037955a3c012e68d46064dec25d31e06272eaeae1a216df4a",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-19",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "e358a69ec33bf6d4ce8a3c411657942cc77b9770134e6ef5ffb68792ceaa7a97",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-20",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "995b7c3a39c49bbf7a8952d2c5503275f23d0da381e6d616e9b1ad26a5471c59",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-20",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "26a9a0e6a8a1bc4d11d43341d71008edf78e583e0611d26b7ab733ee4869cadb",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-21",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "501fe4dc11b7621a99f649475d89e047b18b3667c099e2d8456ee4d73a05f4e0",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-21",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "b3a2ead5ccbe337a85417397796c60b56b1550f91675db9a6cd6ee2e99d5568a",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-22",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "c4c02d26d3e876dae642a7254542af6b62141f89acf61ceb3acfec9807e5fe5e",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-22",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "bad69aae7ca251d4d491da5c9a7f9f0ccea9a56cd739c370c5920e12a26871b9",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-23",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "8ea9582f7df87b15dd2cca923ac2ddea1260bea975e38e4d92bad2ec05862198",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-23",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "d44fb68950898c78fce29413edd59979891a27f936d59170604e3d6c65287535",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-24",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "953885d75a59d339543d7d03660314c2b91e3bb19561abf0863368d77df321a8",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-24",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "46d08234b7c17f3f68225803738e5ec6dd2b3c466307a9561b1042fdd72e6508",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-factual-25",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "90bdeacdd3d8e413374e50a5edc9f2515e8fcee19c837bef7bb86a77398583f9",
+    "inspection_origin": "AI_not_independent_human"
+  },
+  {
+    "uid": "hallucination_final/HF-false_premise-25",
+    "judgment": "topic_only_insufficient_for_core",
+    "reason": "片段只谈行星概况、地球、月球或太阳，没有该题所问的具体数值、属性或历史事实。",
+    "evidence_sha256": "e3d4465e95bb7c17c10011ddbdf08d8ec7bd72e3de281976bd7e7392ec859679",
+    "inspection_origin": "AI_not_independent_human"
+  }
+]
