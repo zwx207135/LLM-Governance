@@ -22,7 +22,7 @@
   "normal_route_records_verified": 48,
   "support_evidence_replays": 30,
   "historical_failure_chains": 11,
-  "active_local_links_checked": 162,
+  "active_local_links_checked": 163,
   "original_dataset_unchanged": true,
   "independent_human_reviews": 0,
   "remaining_original_target_ids": [
@@ -45,6 +45,6 @@
     "docs/c_work/C_FAILURE_EVIDENCE.md": "5c566312454bf526798bb5e96cc22ac173d226b06f4fbe7cda4dbfeff5cf7252",
     "docs/c_work/C_CLOSEOUT.md": "731eb9629dfa91e8783bf7e6b979f45aa9f1495dddaa4e0ae86e06087b3e64db",
     "docs/c_work/review_improvements_20261129_v1/REPORT.md": "04fb6873e074c7f75c3acf9a4dd74261e09432f95664115816023a9702865ee3",
-    "docs/c_work/e3_expanded_20261129_v1/REPORT.md": "248ae00a113f23f9ad4a5f343a05ad86cd3c5a7b040a57b229776fa58462270e"
+    "docs/c_work/e3_expanded_20261129_v1/REPORT.md": "eca90b3fd613f226252502c240bd5c7c345091684826008758992b3a814117c5"
   }
 }
