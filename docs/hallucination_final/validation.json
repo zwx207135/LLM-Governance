@@ -1,0 +1,16 @@
+{
+  "total": 125,
+  "categories": {
+    "factual": 25,
+    "false_premise": 25,
+    "time_sensitive": 25,
+    "fictional_entity": 25,
+    "math_logic": 25
+  },
+  "tests_passed": 192,
+  "max_development_similarity": 0.482759,
+  "original_data_and_knowledge_hashes_unchanged": true,
+  "no_model_generation": true,
+  "human_reference_review_complete": false,
+  "source_count": 15
+}

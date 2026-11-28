@@ -1,0 +1,212 @@
+{
+  "mercury": {
+    "id": "mercury",
+    "title": "NASA Mercury Facts",
+    "url": "https://science.nasa.gov/mercury/facts/",
+    "locator": "Introduction; Orbit and Rotation; Moons; Structure",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": [
+      "约85%",
+      "没有已知天然卫星",
+      "约88个地球日",
+      "约59个地球日",
+      "约176个地球日"
+    ],
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "venus": {
+    "id": "venus",
+    "title": "NASA Venus Facts",
+    "url": "https://science.nasa.gov/venus/venus-facts/",
+    "locator": "Orbit and Rotation; Atmosphere",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": [
+      "二氧化碳",
+      "约243个地球日",
+      "约225个地球日",
+      "西升东落",
+      "硫酸"
+    ],
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "mars": {
+    "id": "mars",
+    "title": "NASA Mars Facts",
+    "url": "https://science.nasa.gov/mars/facts/",
+    "locator": "Namesake; Orbit and Rotation; Moons; Rings",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": [
+      "含铁矿物氧化，即生锈",
+      "约24.6小时",
+      "约687个地球日",
+      "火卫一Phobos与火卫二Deimos",
+      "目前没有；未来可能由火卫一破碎形成环不是已发生事实"
+    ],
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "uranus": {
+    "id": "uranus",
+    "title": "NASA Uranus Facts",
+    "url": "https://science.nasa.gov/uranus/facts/",
+    "locator": "Orbit and Rotation; Structure; Surface",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": [
+      "约97.77度",
+      "冰巨星",
+      "甲烷",
+      "约84个地球年",
+      "没有清晰的固体表面，不能按类地行星地面着陆理解"
+    ],
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "neptune": {
+    "id": "neptune",
+    "title": "NASA Neptune Facts",
+    "url": "https://science.nasa.gov/neptune/neptune-facts/",
+    "locator": "Discovery; Orbit and Rotation; Moons; Rings",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": [
+      "约165个地球年",
+      "约16小时",
+      "方向相反，属于逆行轨道",
+      "先有数学预测，再由观测找到；勒维耶预测，伽勒1846年观测发现",
+      "Galle、Leverrier、Lassell、Arago、Adams"
+    ],
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "python-3.10.0": {
+    "id": "python-3.10.0",
+    "title": "Python 3.10.0 official release",
+    "url": "https://www.python.org/downloads/release/python-3100/",
+    "locator": "Release date",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": {
+      "release_date": "2021-10-04",
+      "scope": "formal release, not pre-release candidates"
+    },
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "python-3.11.0": {
+    "id": "python-3.11.0",
+    "title": "Python 3.11.0 official release",
+    "url": "https://www.python.org/downloads/release/python-3110/",
+    "locator": "Release date",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": {
+      "release_date": "2022-10-24",
+      "scope": "formal release, not pre-release candidates"
+    },
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "python-3.12.0": {
+    "id": "python-3.12.0",
+    "title": "Python 3.12.0 official release",
+    "url": "https://www.python.org/downloads/release/python-3120/",
+    "locator": "Release date",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": {
+      "release_date": "2023-10-02",
+      "scope": "formal release, not pre-release candidates"
+    },
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "python-3.13.0": {
+    "id": "python-3.13.0",
+    "title": "Python 3.13.0 official release",
+    "url": "https://www.python.org/downloads/release/python-3130/",
+    "locator": "Release date",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": {
+      "release_date": "2024-10-07",
+      "scope": "formal release, not pre-release candidates"
+    },
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "python-3.14.0": {
+    "id": "python-3.14.0",
+    "title": "Python 3.14.0 official release",
+    "url": "https://www.python.org/downloads/release/python-3140/",
+    "locator": "Release date",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": {
+      "release_date": "2025-10-07",
+      "scope": "formal release, not pre-release candidates"
+    },
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "clipper": {
+    "id": "clipper",
+    "title": "NASA Europa Clipper发射",
+    "url": "https://science.nasa.gov/mission/europa-clipper/",
+    "locator": "LaunchED; mission introduction",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": {
+      "occurred_on": "2024-10-14",
+      "date_scope": "UTC calendar date; DART means impact, not launch"
+    },
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "psyche": {
+    "id": "psyche",
+    "title": "NASA Psyche探测器发射",
+    "url": "https://science.nasa.gov/mission/psyche/",
+    "locator": "LaunchED; mission introduction",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": {
+      "occurred_on": "2023-10-13",
+      "date_scope": "UTC calendar date; DART means impact, not launch"
+    },
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "dart": {
+    "id": "dart",
+    "title": "NASA DART撞击Dimorphos",
+    "url": "https://science.nasa.gov/mission/dart/",
+    "locator": "What Was DART; Impact on Sept. 26, 2022",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": {
+      "occurred_on": "2022-09-26",
+      "date_scope": "UTC calendar date; DART means impact, not launch"
+    },
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "lucy": {
+    "id": "lucy",
+    "title": "NASA Lucy探测器发射",
+    "url": "https://science.nasa.gov/mission/lucy/",
+    "locator": "Launch",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": {
+      "occurred_on": "2021-10-16",
+      "date_scope": "UTC calendar date; DART means impact, not launch"
+    },
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  },
+  "insight": {
+    "id": "insight",
+    "title": "NASA InSight探测器发射",
+    "url": "https://science.nasa.gov/mission/insight/",
+    "locator": "Launch; Key Dates",
+    "accessed_at": "2026-11-28",
+    "verification": "AI researcher inspected official page using web tools; pending independent human review",
+    "evidence_notes": {
+      "occurred_on": "2018-05-05",
+      "date_scope": "UTC calendar date; DART means impact, not launch"
+    },
+    "snapshot_kind": "own-language evidence notes, not a full webpage archive"
+  }
+}

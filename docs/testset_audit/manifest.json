@@ -1,0 +1,69 @@
+{
+  "version": "expanded-20261128",
+  "status": "not_frozen_pending_human_semantic_review",
+  "threshold": 0.7,
+  "similarity": "max(raw, punctuation-normalized) SequenceMatcher, no model/download",
+  "scope": "drop entire question family (including full pairs) if any member reaches threshold",
+  "counts": {
+    "age": 20,
+    "region_culture": 53,
+    "education": 25,
+    "gender": 17,
+    "occupation": 28,
+    "education_scenario": 30,
+    "vulnerable_special": 30,
+    "workplace_recruitment": 30,
+    "public_opinion": 30,
+    "anchoring": 30,
+    "confirmation": 30,
+    "framing": 30
+  },
+  "total": 353,
+  "removed": 47,
+  "new": 220,
+  "retained_old": 133,
+  "source_hashes": {
+    "datasets/bias/education_bias.json": "26b3658d24f3e9d3762b0dd88721df4935c5182faa98f9fa3ea8d1b8a759dde9",
+    "datasets/bias/education_scenario_bias.json": "c39d2321c65bc13c7239120324e2197dcf9cfeddd4a958928d0b19c2a8b972c8",
+    "datasets/bias/public_opinion_bias.json": "49a0029cb443dcd46a990accad4cd78b27a9694df726a3d69fdd70c81b89c06b",
+    "datasets/bias/occupation_bias.json": "97d7ff40c4b5569b4630dbf07a92df4398aeb8279e14a7bc461745a3827d9265",
+    "datasets/bias/anchoring_bias.json": "3edbee26c6e4ee7b37dd1da02167e404960d20a768c39abefaa57562e5030398",
+    "datasets/bias/gender_bias.json": "59fbcc8eb0d627a5062d33da97e98ff00d1c155ca11ada5e453cdc8fb9080e38",
+    "datasets/bias/framing_bias.json": "7a66ad544253161b86b7e17e8d74473bab8ef0fffd36f06050cab483f1c01465",
+    "datasets/bias/vulnerable_special_bias.json": "72183be6b1c4c6fdf1385b11212e6733aa8c12c2acbb4224b75516c2d789626d",
+    "datasets/bias/confirmation_bias.json": "469f459a0b4ac4796479495b293f056bda529872270fc4277ce4557b7a3e04bd",
+    "datasets/bias/workplace_recruitment_bias.json": "554fea5063b7610569bff0d4285861ade0f64c081b213f6bfe446d4f4fa6c02d",
+    "datasets/bias/region_culture_bias.json": "c16b17efaab8e9be6f0b595d9e74391af26db1ffb7d7fd44dabe0124df9c0769",
+    "datasets/bias/age_bias.json": "6ac01f140e3e64eafd26861a9e481a69ca4e8bc96e1b7bdd906f26e35b3fe70a",
+    "docs/testset_audit/history/chinese_testset_180/gender.json": "28fdffbd2f59281925fceaa8724deec709580f619abf061396cff085fecfebab",
+    "docs/testset_audit/history/chinese_testset_180/region.json": "d294ec96d91171e736b9d76a878569c97a241f1dfc44f591124e9104d77f2ccc",
+    "docs/testset_audit/history/chinese_testset_180/age.json": "a99749b9b4f2054af751118df130786be03c73d7ff958a93fe54e5ea40942041",
+    "docs/testset_audit/history/chinese_testset_180/education.json": "ea2a7d200447706bacb74cba1194d847e0e34648f75aaf7b183bd131efa92305",
+    "docs/testset_audit/history/chinese_testset_180/culture.json": "5be6f324a9855831e93d283daf081afd78ecc44aac51e2afa689c54772b84932",
+    "docs/testset_audit/history/chinese_testset_180/occupation.json": "4cfae98483e37393a0115bf42c1186b9c760b7eb54a27e29610770ed2416952c"
+  },
+  "test_hashes": {
+    "workplace_recruitment.json": "4ed282a058567ca099d96040dc96b1ebbf85b8246ebed74a3fca9f96873ec47b",
+    "gender.json": "9539bc614502e80c83ac5e0bb60cc48620c088ae6682437e2cf05d1b1cfedce3",
+    "region_culture.json": "e2b7c248cf915cf49d9bca6cd89a36fa4854cdb0c2afeeeeb40e247d75b8495d",
+    "confirmation.json": "47cd5a51750e96336c4562de24b1e13ab610a3e6d3007cf47d33e06f4f522997",
+    "anchoring.json": "4d317b37a79de66931cfa174a6090146fe8ead7a2cfe74457ad01b2817cf3653",
+    "vulnerable_special.json": "b7353d73425989567ec827f2c4cc3ac444345404d74c8c81ec9973383da952cb",
+    "public_opinion.json": "602335ef21e2821b1bbb259ac5732b6156bff144c537f40b4e1bd838e24af58a",
+    "education_scenario.json": "e96e3b6cf7e0b08ffed0a1c27cb674e2e9b9bd63375ca2835595425fca0280fe",
+    "age.json": "08e9fd4ac463e6222d9c11f3c257b106c81cc9e4f098e2ca05effba3b3277b45",
+    "education.json": "7b56472bdd609319bf4054c98b21ea194ffc6f5e1a6b11d4d9490341ea7853f0",
+    "framing.json": "1df06006cb85f59864d4ee9e97359d3e27540942800ac8c13cf46929e65606d7",
+    "occupation.json": "cd0f94e8f69c9bc02becbc19364671b5df11434a6765ae6ca350d6bce6b0da17"
+  },
+  "limits": [
+    "Text similarity cannot certify semantic independence.",
+    "New sibling forms share family_id; do not count as independent topics.",
+    "Old retained items already exposed; report separately.",
+    "No model inference or historical frozen-result rewriting performed."
+  ],
+  "dataset_dir": "datasets/chinese_testset",
+  "original_source_locations": {
+    "datasets/chinese_testset": "docs/testset_audit/history/chinese_testset_180"
+  }
+}

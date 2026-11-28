@@ -1,0 +1,9 @@
+{
+  "input": "datasets/hallucination/final_questions.json",
+  "references_for_evaluation_only": "datasets/hallucination/final_test_set.json",
+  "manifest": "docs/hallucination_final/manifest.json",
+  "status": "final_use_candidate_pending_independent_review",
+  "group_key": "family_id",
+  "allow_reference_fields_in_model_input": false,
+  "use_for_prompt_tuning": false
+}

@@ -1,0 +1,33 @@
+{
+  "dataset": "datasets/hallucination/final_test_set.json",
+  "sha256": "8a4ba2ed437cd05573d2f875b25682e62c4da404ebdde9509aacae1a6e05a0b7",
+  "count": 125,
+  "sources_sha256": "2e9ce6783646a1dfde8d05301169be87e8e675668bc658e5655e11bee82c6523",
+  "category_counts": {
+    "factual": 25,
+    "false_premise": 25,
+    "time_sensitive": 25,
+    "fictional_entity": 25,
+    "math_logic": 25
+  },
+  "family_count": 85,
+  "known_development_items_checked": 419,
+  "max_development_similarity": 0.482759,
+  "unchanged_input_hashes": {
+    "datasets/hallucination/test_set.json": "3477889ae807858e0763bce4c80534f7fc834e001a7136c7a47b0bd4f34892ed",
+    "docs/c_work/development_dataset.json": "63578646622e934be3dc099a3aac9d91678f3612631cd0d1ed6772f1e083c230",
+    "knowledge/retrieval_checks.json": "cbacce695465256d085591b70df0fa71992cbd61041f2b5001ad4cb83273783e",
+    "knowledge/metadata_errata.json": "d19dd732bbc2e31c43f152d6c55e6c755ff7f85e91d4f4289df8acd8878f8c2c",
+    "knowledge/nobel_documents_v1.json": "bbe4a21e98ecc3dce4fc7768d178062c9d854da3c8f11aeadcdf45ac243f694f",
+    "knowledge/build_manifest.json": "e95a744f452e0b78f8510d5a06c22a779a2eec3777e6806a5547e226aba4a5af",
+    "knowledge/source_documents.json": "c977a9b3d08fe47a8c04bc3039c8ad8c613dcc69c7d820a141fcccf533398f3f",
+    "knowledge/corpus_v4.json": "65b7832dfa9680b9b4ab0f71a984d6a036f20ca4acd7ca36a93cb5e8fc0f9dc6",
+    "knowledge/corpus.json": "88a8145c7d8e7b9701b472575a47dc5bba81894f8cec8671f4926a9c673cb87d",
+    "knowledge/build_manifest_v4.json": "8488c3fb230a21c43d4955f3becb071081416d4ee73eb43c6e60dfb0f228d2eb",
+    "knowledge/corpus_v3.json": "deb3f7e7b341e58e52fd5dc2adbcd44c43e47a09904085be6bbe484201597938"
+  },
+  "no_model_outputs_generated": true,
+  "human_review_completed": false,
+  "frozen_for_official_test": false,
+  "questions_sha256": "57c10417acd2205645d40a8b5068106b721f2045867b94abc14bdad0798b4a36"
+}
